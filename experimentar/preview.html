@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src data: blob:">
+<title>Pré-visualização</title>
+</head>
+<body>
+<script>
+// recebe o código uma única vez, da página que abriu esta moldura
+addEventListener('message',function on(e){
+  if(e.source!==parent||typeof e.data?.nexusPreview!=='string')return
+  removeEventListener('message',on)
+  document.open();document.write('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data: blob:; font-src data:; media-src data: blob:">'+e.data.nexusPreview);document.close()
+})
+</script>
+</body>
+</html>

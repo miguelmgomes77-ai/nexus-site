@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "releases": [
+  {
+   "platform": "server",
+   "version": "3.0.1",
+   "title": "N.E.X.U.S Servidor 3.0.1",
+   "notes": [
+    "Corrige a falha da 3.0.0 que deixava a IA sem responder.",
+    "Aparelhos novos entram com um código de 8 números, um convite ou uma conta.",
+    "Lê PDF: anexe e peça um resumo.",
+    "Pesquisa com fontes, notícias, tempo, câmbio e tradução, sempre com o seu sim antes de enviar algo para fora.",
+    "Baixa e troca modelos do Ollama dentro do ADM, sem abrir o terminal.",
+    "Sincronização por conta, cofre cifrado, cópias automáticas e restauração.",
+    "Kit com 35 ferramentas que funcionam sem internet.",
+    "Mais de 80 correções no chat, nas contas e na segurança."
+   ],
+   "downloadUrl": "https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-Instalador-3.0.1.exe",
+   "sha256": "cead64897b70b7fdf96e9aad029680b2d76a2d545ca21e5f56af7381fafa5614",
+   "size": 136931632,
+   "publishedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+   "platform": "desktop",
+   "version": "3.0.1",
+   "title": "N.E.X.U.S Desktop 3.0.1",
+   "notes": [
+    "Procura o servidor na sua rede e volta a ligar sozinho.",
+    "Agenda, notas, listas, cofre e kit funcionam mesmo sem servidor.",
+    "Lê PDF: anexe e peça um resumo.",
+    "Pesquisa com fontes, notícias, tempo, câmbio e tradução.",
+    "Sincroniza com a sua conta, se você ligar.",
+    "Atualização conferida antes de abrir."
+   ],
+   "downloadUrl": "https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-Instalador-3.0.1.exe",
+   "sha256": "ffd66c21af8d8bfd2849d282aec35a60c8ac8c39cd0d5efd48da843b98ab2f71",
+   "size": 123909941,
+   "publishedAt": "2026-12-23T12:00:00Z"
+  },
+  {
+   "platform": "android",
+   "version": "3.0.1",
+   "title": "N.E.X.U.S Android 3.0.1",
+   "notes": [
+    "Lembretes que tocam na hora, mesmo com o aplicativo fechado.",
+    "Procura o servidor na sua rede e liga por código, link ou QR Code.",
+    "Conversa por voz, também pelo botão de assistente do telefone.",
+    "Recebe textos e PDF de outros aplicativos: toque em Partilhar e escolha o N.E.X.U.S.",
+    "Agenda, notas, listas, cofre e 35 ferramentas sem internet.",
+    "Instala por cima da versão anterior e guarda os seus dados."
+   ],
+   "downloadUrl": "https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-3.0.1.apk",
+   "sha256": "8fccd0b4c2d22f26ce82275bb110af8efe2224146cd57a2ea1a2b95932c862ee",
+   "size": 6316633,
+   "publishedAt": "2026-12-23T12:00:00Z"
+  }
+ ]
+}

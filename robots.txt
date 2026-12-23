@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nexus-ia-oficial.netlify.app/sitemap.xml

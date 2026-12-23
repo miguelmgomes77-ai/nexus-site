@@ -1,0 +1,95 @@
+/* A página funciona sem este arquivo: aqui ficam o menu do celular, as animações, a busca de versões e o cadastro. */
+// Cadastro: a chave publicável só permite chamar as funções de cadastro e cancelamento.
+const SUPABASE_URL='https://ysntrwtymyycpfpqixur.supabase.co'
+const SUPABASE_KEY='sb_publishable_YP-dm1MHXbTSWGjg4YEDPA_uqrZM0q1'
+const one=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
+const OFF='O cadastro está fora do ar neste momento. O próprio aplicativo também avisa quando sai uma versão nova.'
+const rpc=async(fn,args)=>{
+  let r;try{r=await fetch(`${SUPABASE_URL}/rest/v1/rpc/${fn}`,{method:'POST',headers:{'Content-Type':'application/json',apikey:SUPABASE_KEY},body:JSON.stringify(args)})}catch{throw Error(navigator.onLine?OFF:'Você está sem internet. Tente de novo quando ela voltar.')}
+  if(!r.ok)throw Error(OFF)
+}
+
+/* Menu do celular */
+const toggle=one('.menu-toggle'),menu=one('#menu')
+const openMenu=v=>{menu.classList.toggle('open',v);toggle.setAttribute('aria-expanded',String(v))}
+toggle.addEventListener('click',()=>openMenu(!menu.classList.contains('open')))
+menu.addEventListener('click',e=>{if(e.target.closest('a'))openMenu(false)})
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){openMenu(false);toggle.focus()}})
+
+/* Animações, só para quem não pediu menos movimento */
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches
+if(!calm&&'IntersectionObserver' in window){
+  const seen=new IntersectionObserver(list=>{for(const e of list)if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}},{threshold:.12,rootMargin:'0px 0px -40px 0px'})
+  for(const sel of ['.head','.card','.steps li','.dl','.notice','.vs','.or','.tabs','.panels','.timeline li','.signup','.faq details','.feat','.pv','.node','.split','.privacy','.phones figure'])
+    all(sel).forEach((el,i)=>{if(el.classList.contains('reveal'))return;el.classList.add('reveal');el.style.setProperty('--d',Math.min(i,5)*.08+'s');seen.observe(el)})
+  all('.steps').forEach(el=>seen.observe(el))
+}else all('.steps').forEach(el=>el.classList.add('in'))
+document.addEventListener('pointermove',e=>{const el=e.target.closest?.('.card,.dl,.vs');if(!el)return;const r=el.getBoundingClientRect();el.style.setProperty('--mx',e.clientX-r.left+'px');el.style.setProperty('--my',e.clientY-r.top+'px')},{passive:true})
+const canvas=one('#dust')
+if(canvas&&!calm){
+  const ctx=canvas.getContext('2d');let w,h,dots=[]
+  const size=()=>{const d=Math.min(devicePixelRatio||1,2);w=innerWidth;h=innerHeight;canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);dots=Array.from({length:Math.round(Math.min(60,w*h/24000))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.4+.3,v:Math.random()*.25+.05,p:Math.random()*Math.PI*2}))}
+  size();addEventListener('resize',size)
+  const tick=t=>{
+    ctx.clearRect(0,0,w,h)
+    for(const d of dots){d.y-=d.v;d.x+=Math.sin(t/3000+d.p)*.15;if(d.y<-5){d.y=h+5;d.x=Math.random()*w}ctx.beginPath();ctx.arc(d.x,d.y,d.r,0,7);ctx.fillStyle=`rgba(236,200,120,${.25+.35*Math.sin(t/900+d.p)**2})`;ctx.fill()}
+    requestAnimationFrame(tick)
+  }
+  requestAnimationFrame(tick)
+}
+{
+  const bar=one('#progress'),up=one('#topo'),scroll=()=>{const m=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${m>0?scrollY/m:0})`;up.classList.toggle('on',scrollY>900)}
+  addEventListener('scroll',scroll,{passive:true});scroll();up.addEventListener('click',()=>scrollTo({top:0,behavior:calm?'auto':'smooth'}))
+}
+
+/* Abas dos requisitos: sem JavaScript, os quatro painéis aparecem por extenso */
+{
+  const list=one('#requisitos .tabs'),tabs=all('#requisitos [role=tab]'),pick=t=>tabs.forEach(x=>{const on=x===t,p=document.getElementById(x.getAttribute('aria-controls'));x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;p.hidden=!on;p.setAttribute('role','tabpanel')})
+  list.hidden=false;all('.panel-title').forEach(x=>{x.hidden=true});pick(tabs[0])
+  tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(t));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const n=tabs[(i+k+tabs.length)%tabs.length];pick(n);n.focus()})})
+}
+
+/* Busca nas versões anteriores */
+{
+  const box=one('#archive-search'),empty=one('#archive-empty'),rows=all('.archive-row')
+  box.closest('label').hidden=false
+  box.addEventListener('input',()=>{
+    const q=box.value.trim().toLocaleLowerCase('pt-BR');let n=0
+    rows.forEach(r=>{const on=r.dataset.busca.includes(q);r.hidden=!on;n+=on})
+    all('.archive details').forEach(d=>{const some=!!d.querySelector('.archive-row:not([hidden])');d.hidden=!some;if(q)d.open=some})
+    empty.hidden=n>0
+  })
+}
+
+/* Partilhar */
+{
+  const b=one('#partilhar'),data={title:'N.E.X.U.S',text:'Um assistente com IA em português que roda no seu próprio computador. Grátis para Windows e Android.',url:'https://nexus-ia-oficial.netlify.app/'}
+  if(navigator.share||navigator.clipboard){b.hidden=false;b.addEventListener('click',async()=>{
+    try{if(navigator.share)await navigator.share(data);else{await navigator.clipboard.writeText(data.text+' '+data.url);b.textContent='Link copiado';setTimeout(()=>{b.textContent='Partilhar o N.E.X.U.S'},2500)}}catch{}
+  })}
+}
+
+/* Cadastro de e-mail */
+const form=one('#signup'),status=one('#status'),email=one('#email'),show=(text,kind='')=>{status.textContent=text;status.className='status '+kind}
+form.hidden=false
+const token=new URLSearchParams(location.search).get('unsubscribe')
+if(token){
+  // cancelar pede um toque: leitores de e-mail abrem os links sozinhos para os verificar
+  history.replaceState(null,'',location.pathname+'#atualizacoes')
+  form.hidden=true;one('#atualizacoes').scrollIntoView()
+  const box=document.createElement('div'),b=document.createElement('button');box.className='leave';b.className='btn';b.type='button';b.textContent='Cancelar a minha inscrição'
+  box.append(b,status);form.after(box);one('.signup-text h2').textContent='Deixar de receber os avisos';one('.signup-text p').textContent='Toque no botão para sair da lista de e-mails.'
+  b.addEventListener('click',async()=>{b.disabled=true;try{await rpc('unsubscribe',{p_token:token});b.hidden=true;show('Pronto. Você não receberá novos avisos.','ok')}catch(e){b.disabled=false;show(e.message,'err')}})
+}
+email.addEventListener('input',()=>email.removeAttribute('aria-invalid'))
+form.addEventListener('submit',async e=>{
+  e.preventDefault()
+  const d=new FormData(form),value=String(d.get('email')||'').trim(),b=form.querySelector('button[type=submit]')
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)){email.setAttribute('aria-invalid','true');email.focus();return show('Digite um e-mail válido, como voce@exemplo.com.','err')}
+  if(d.get('consent')!=='on')return show('Marque a caixa para aceitar receber os avisos.','err')
+  b.disabled=true;b.textContent='Enviando…';show('')
+  // a resposta é a mesma para um e-mail novo ou repetido: ninguém descobre aqui quem está na lista
+  try{await rpc('subscribe',{p_email:value,p_consent:true,p_company:String(d.get('company')||'')});show('Pronto! Você receberá um aviso quando sair uma versão nova.','ok');form.reset()}
+  catch(x){show(x.message,'err')}
+  finally{b.disabled=false;b.textContent='Cadastrar e-mail'}
+})

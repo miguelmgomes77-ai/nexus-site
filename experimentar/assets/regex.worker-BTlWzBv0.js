@@ -1,0 +1,3 @@
+(function(){function e({pattern:e,flags:t=``,text:n}){let r;if(!String(e||``).trim())throw Error(`Preencha “Expressão”.`);try{r=new RegExp(e,[...new Set((t.match(/[imsuvy]/g)||[]).concat(`g`))].join(``))}catch{throw Error(`Expressão regular inválida: confira parênteses, colchetes e barras.`)}let i=[];for(let e of String(n).matchAll(r))if(i.push(`${i.length+1}. ${e[0]||`(vazio)`} · posição ${e.index}`),i.length>=500)break;return i.length?i.join(`
+`)+(i.length===500?`
+(mostrando as 500 primeiras)`:``):`Padrão válido, nenhuma ocorrência encontrada.`}onmessage=({data:t})=>{try{postMessage({text:e(t)})}catch(e){postMessage({error:e.message})}}})();

@@ -2,15 +2,26 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<!-- This site is hosted on Netlify. Anyone can build and deploy a site
-     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=5de0b0b2-8e70-4df9-b27b-8b5c8f352aa4
-     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#060607">
-<meta name="description" content="N.E.X.U.S é um assistente com inteligência artificial que roda no seu próprio computador. Baixe para Windows e Android.">
-<title>N.E.X.U.S — assistente pessoal com IA</title>
+<title>N.E.X.U.S: assistente com IA em português, grátis, no seu computador</title>
+<meta name="description" content="Assistente com inteligência artificial que roda no seu PC e atende o celular. Conversa, lembretes, imagens, voz e 35 ferramentas sem internet. Grátis para Windows e Android.">
+<link rel="canonical" href="https://nexus-ia-oficial.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="N.E.X.U.S">
+<meta property="og:title" content="N.E.X.U.S: a sua inteligência artificial, no seu computador">
+<meta property="og:description" content="Conversa em português, lembretes, imagens, voz e 35 ferramentas sem internet. Grátis para Windows e Android. Experimente no navegador, sem instalar.">
+<meta property="og:url" content="https://nexus-ia-oficial.netlify.app/">
+<meta property="og:image" content="https://nexus-ia-oficial.netlify.app/img/partilha.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="N.E.X.U.S: a sua inteligência artificial, no seu computador">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="site.css">
+<link rel="apple-touch-icon" href="img/192.png">
+<link rel="stylesheet" href="site.css?v=3.0.1">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"N.E.X.U.S","description":"Assistente com inteligência artificial em português que roda no computador da pessoa e atende celulares e outros PCs.","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Android 7.0 ou mais novo","softwareVersion":"3.0.1","datePublished":"2026-12-23","inLanguage":"pt-BR","url":"https://nexus-ia-oficial.netlify.app/","downloadUrl":"https://nexus-ia-oficial.netlify.app/#downloads","image":"https://nexus-ia-oficial.netlify.app/img/partilha.png","screenshot":"https://nexus-ia-oficial.netlify.app/img/conversa.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -25,12 +36,11 @@
     </a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span class="sr">Menu</span></button>
     <nav id="menu" aria-label="Seções">
-      <a href="#novo">Novo no 3.0</a>
+      <a href="./experimentar/">Experimentar</a>
+      <a href="#novo">Novidades</a>
       <a href="#recursos">Recursos</a>
       <a href="#como-funciona">Como instalar</a>
-      <a href="#downloads">Downloads</a>
-<a href="#arquivo">Versões anteriores</a>
-      <a href="#requisitos">Requisitos</a>
+      <a href="#privacidade">Privacidade</a>
       <a href="#ajuda">Ajuda</a>
       <a class="nav-cta" href="#downloads">Baixar</a>
     </nav>
@@ -39,372 +49,348 @@
 
 <main id="conteudo">
 
-  <!-- Abertura -->
   <section class="hero">
     <div class="wrap hero-in">
       <div class="emblem" aria-hidden="true">
         <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
         <span class="core">✦</span>
       </div>
-      <p class="kicker"><span class="live"></span> Novas versões já disponíveis</p>
+      <p class="kicker"><span class="live"></span> Versão 3.0.1 · 23 de dezembro de 2026</p>
       <h1>Sua inteligência artificial,<br><span class="gold">no seu computador.</span></h1>
-      <p class="lead">O N.E.X.U.S conversa, ouve sua voz, cria imagens e organiza suas ideias. Tudo roda num servidor na sua casa, e o celular e os outros computadores se conectam a ele.</p>
+      <p class="lead">O N.E.X.U.S conversa em português, avisa dos seus compromissos, cria imagens e traz 35 ferramentas que funcionam sem internet. A IA roda num computador da sua casa; o celular e os outros PCs usam a mesma.</p>
       <div class="actions">
-        <a class="btn" href="#downloads">Baixar o N.E.X.U.S</a>
-        <a class="btn glass" href="#atualizacoes">Receber novidades</a>
+        <a class="btn" href="#downloads">Baixar grátis</a>
+        <a class="btn glass" href="./experimentar/">Experimentar no navegador</a>
       </div>
       <ul class="stats" aria-label="Destaques">
-        <li><b>3</b><span>plataformas</span></li>
-        <li><b>100%</b><span>na sua rede</span></li>
-        <li><b>0</b><span>assinaturas</span></li>
+        <li><b>Grátis</b><span>sem assinatura</span></li>
+        <li><b>35</b><span>ferramentas sem internet</span></li>
+        <li><b>3</b><span>aplicativos: Servidor, Desktop e Android</span></li>
       </ul>
     </div>
 
     <div class="wrap stage">
-      <figure class="app" aria-label="Exemplo de conversa no N.E.X.U.S">
-        <div class="app-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="app-title">✦ N.E.X.U.S</span><span class="app-status">conectado</span></div>
-        <div class="app-body">
-          <p class="msg you">Nexus, cria uma imagem de um farol no fim da tarde?</p>
-          <p class="msg ai">Claro! Mandei para o gerador de imagens do servidor. Leva uns minutos, te aviso quando ficar pronta.</p>
-          <p class="msg you">E anota pra eu comprar café amanhã.</p>
-          <p class="msg ai">Anotado nas suas notas. Quer que eu te lembre de manhã?</p>
-        </div>
-        <div class="app-input"><span>Escreva ou fale com o N.E.X.U.S</span><span class="mic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span></div>
+      <figure class="shots">
+        <img class="shot" src="img/conversa.webp" width="1920" height="1200" fetchpriority="high" alt="Conversa no N.E.X.U.S: a previsão do tempo em Lisboa, a conta de 15% de 2.340 e um lembrete criado por mensagem">
+        <img class="shot-phone" src="img/android-conversa.webp" width="540" height="1200" alt="O N.E.X.U.S no celular, no tema claro, com uma conta e um lembrete">
+        <figcaption>Telas reais da versão 3.0.1, no Windows e no Android.</figcaption>
       </figure>
     </div>
+  </section>
 
-    <div class="ribbon" aria-hidden="true">
-      <div class="ribbon-track">
-        <span>Conversa natural</span><i>✦</i><span>Voz e humor</span><i>✦</i><span>Geração de imagens</span><i>✦</i><span>Notas offline</span><i>✦</i><span>Contas individuais</span><i>✦</i><span>Rede local</span><i>✦</i><span>Avisos por e-mail</span><i>✦</i>
-        <span>Conversa natural</span><i>✦</i><span>Voz e humor</span><i>✦</i><span>Geração de imagens</span><i>✦</i><span>Notas offline</span><i>✦</i><span>Contas individuais</span><i>✦</i><span>Rede local</span><i>✦</i><span>Avisos por e-mail</span><i>✦</i>
+  <section id="experimente" class="wrap section">
+    <div class="split">
+      <div>
+        <div class="head"><span class="eyebrow">Sem instalar</span><h2>Teste agora, <span class="gold">aqui no navegador.</span></h2><p>É o mesmo N.E.X.U.S, só que sem a IA. Contas em português, lembretes, notas, listas e as 35 ferramentas já funcionam. O que você escreve fica no seu navegador.</p></div>
+        <ul class="chips links" aria-label="Abrir uma ferramenta">
+          <li><a class="chip" href="./experimentar/#/kit/compound">Juros compostos</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/rule3">Regra de três</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/convert">Conversor de unidades</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/qr">QR Code</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/password">Gerador de senha</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/splitbill">Divisor de despesas</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/fuel">Álcool ou gasolina?</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/dates">Datas e prazos</a></li>
+          <li><a class="chip" href="./experimentar/#/kit/diff">Comparador de textos</a></li>
+          <li><a class="chip" href="./experimentar/#/notas">Notas</a></li>
+        </ul>
+        <div class="actions left"><a class="btn" href="./experimentar/">Abrir o N.E.X.U.S</a></div>
       </div>
+      <figure class="shots flat"><img class="shot" src="img/juros.webp" width="1920" height="1200" loading="lazy" alt="Ferramenta de juros compostos: 1.000 iniciais e 200 por mês a 10% ao ano por 5 anos dão 16.922,76"></figure>
     </div>
   </section>
 
-  <!-- Novo no 3.0 -->
   <section id="novo" class="wrap section">
     <div class="head">
-      <span class="eyebrow">Novo na versão 3.0</span>
-      <h2>Mais bonito, mais claro, <span class="gold">mais útil.</span></h2>
-      <p>A 3.0 renova o visual do Servidor, do Desktop e do Android, com tons quentes e leitura confortável.</p>
+      <span class="eyebrow">Novo na versão 3.0.1</span>
+      <h2>Mais útil, mais firme, <span class="gold">mais seu.</span></h2>
+      <p>Uma atualização grande para o Servidor, o Desktop e o Android. A 3.0.0 falhava nas perguntas à IA: se você a instalou, atualize.</p>
     </div>
     <div class="feats">
-      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4"/></svg></div><h3>Nova interface</h3><p>Visual renovado em tons quentes, com respostas bem formatadas e fáceis de ler.</p></article>
-      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></div><h3>Nexus Code</h3><p>Um modo para explicar, revisar, corrigir e testar código, com blocos que você copia, baixa e pré-visualiza.</p></article>
-      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div><h3>Catálogo de plugins</h3><p>Acrescente ferramentas ao N.E.X.U.S e importe plugins por endereço.</p></article>
-      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M5 9l7 1.5L19 9M12 10.5V15m0 0-3 6m3-6 3 6"/></svg></div><h3>Mais acessível</h3><p>Melhorias de acessibilidade para que mais gente use o app com conforto.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg></div><h3>Lembretes que avisam mesmo</h3><p>Escreva “me lembre de pagar a luz amanhã às 9h”. No Android o aviso toca na hora, mesmo com o aplicativo fechado.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M5 12a10 10 0 0 1 14 0M8 15a5.5 5.5 0 0 1 8 0"/><circle cx="12" cy="19" r="1"/></svg></div><h3>Celular ligado em segundos</h3><p>O aplicativo acha o servidor na sua rede. Depois é um código de 8 números, um link ou um QR Code.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 11h6M9 15h6"/></svg></div><h3>Pergunte a um PDF</h3><p>Anexe o arquivo e peça um resumo, os pontos principais ou perguntas para estudar. O PDF é lido no seu aparelho.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 5 5M11 8v6M8 11h6"/></svg></div><h3>Respostas com fonte</h3><p>A pesquisa lê a Wikipédia e responde com os links, para você conferir. Notícias, tempo e câmbio também dizem de onde vêm.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div><h3>Conversa por voz</h3><p>No Android, no Chrome e no Edge: fale, ouça e continue. No celular, o botão de assistente pode abrir o N.E.X.U.S. No Windows, use o ditado (Win + H).</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 8a7 7 0 0 1 12-1l2 5M18 16a7 7 0 0 1-12 1l-2-5"/></svg></div><h3>Tudo igual nos aparelhos</h3><p>Com uma conta no seu servidor, conversas, notas, listas e agenda podem aparecer em todos. Você liga se quiser.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Pergunta antes de enviar</h3><p>Quando algo precisa sair da sua casa, o N.E.X.U.S diz o quê e para onde, e espera o seu sim.</p></article>
+      <article class="feat"><span class="pill-new">Novo</span><div class="ico"><svg viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></div><h3>Mais de 80 correções</h3><p>Uma lista de defeitos foi revista ponto a ponto: chat, ferramentas, contas, segurança e celular.</p></article>
     </div>
   </section>
 
-  <!-- Nexus Code -->
   <section id="code" class="wrap section">
     <div class="split">
       <div>
-        <div class="head"><span class="eyebrow">Nexus Code</span><h2>Um parceiro para <span class="gold">escrever código.</span></h2><p>Peça uma explicação, uma revisão ou uma correção. O código volta em blocos organizados, prontos para usar.</p></div>
-        <ul class="ticks"><li>Copie o bloco com um toque</li><li>Baixe como arquivo</li><li>Pré-visualize antes de usar</li><li>Explique, revise, corrija e teste</li></ul>
+        <div class="head"><span class="eyebrow">Nexus Code</span><h2>Um parceiro para <span class="gold">escrever código.</span></h2><p>Peça uma explicação, uma revisão, uma correção ou os testes. O código volta em blocos prontos para usar. O N.E.X.U.S escreve o código; quem o executa é você.</p></div>
+        <ul class="ticks"><li>Copie ou baixe o bloco com um toque</li><li>Veja páginas HTML numa área isolada</li><li>Anexe código, textos e PDF</li><li>Funciona com a IA do seu computador</li></ul>
       </div>
-      <figure class="codewin" aria-label="Exemplo de bloco de código">
-        <div class="codewin-bar"><span>soma.py</span><span class="acts"><span>Copiar</span><span>Baixar</span><span>Visualizar</span></span></div>
-<pre><span class="c"># Soma só os números positivos</span>
-<span class="k">def</span> <span class="f">soma_positivos</span>(numeros):
-    <span class="k">return</span> <span class="f">sum</span>(n <span class="k">for</span> n <span class="k">in</span> numeros <span class="k">if</span> n &gt; 0)
-
-<span class="f">print</span>(soma_positivos([3, -1, 4, -5]))  <span class="c"># 7</span></pre>
-      </figure>
+      <figure class="shots flat"><img class="shot" src="img/codigo.webp" width="1920" height="1200" loading="lazy" alt="Nexus Code com uma função em Python que soma só os números positivos de uma lista"></figure>
     </div>
   </section>
 
-  <!-- Como se conecta -->
   <section id="conexao" class="wrap section">
     <div class="head center"><span class="eyebrow">Como tudo se conecta</span><h2>Um servidor, <span class="gold">todos os aparelhos.</span></h2></div>
     <div class="flow">
       <div class="flow-col"><div class="node"><b>Desktop</b><span>Os outros PCs da casa</span></div><div class="node"><b>Android</b><span>Celulares e tablets</span></div></div>
       <div class="link" aria-hidden="true"></div>
-      <div class="node core-node"><b>N.E.X.U.S Servidor</b><span>Guarda as contas e atende todos</span></div>
+      <div class="node core-node"><b>N.E.X.U.S Servidor</b><span>O PC que fica ligado e atende todos</span></div>
       <div class="link" aria-hidden="true"></div>
-      <div class="flow-col"><div class="node"><b>Ollama ou API</b><span>O motor de conversa</span></div><div class="node"><b>Gerador de imagens</b><span>Stable Diffusion no servidor</span></div></div>
+      <div class="flow-col"><div class="node"><b>Ollama ou uma API</b><span>O motor da conversa</span></div><div class="node"><b>Imagens</b><span>Stable Diffusion no seu PC ou Pollinations.ai</span></div></div>
     </div>
-    <p class="flow-cap">Tudo pela sua rede. Para usar fora de casa, use uma VPN ou HTTPS.</p>
+    <p class="flow-cap">Cada aparelho entra com um código, um convite ou uma conta. Para usar fora de casa, ligue os aparelhos por uma VPN, como o Tailscale.</p>
   </section>
 
-  <!-- Demonstração interativa -->
-  <section id="demo" class="wrap section">
-    <div class="head center"><span class="eyebrow">Experimente</span><h2>Toque e veja o N.E.X.U.S <span class="gold">responder.</span></h2><p>Escolha um pedido e veja como é a conversa.</p></div>
-    <div class="try">
-      <div class="chips" role="tablist" aria-label="Pedidos de exemplo">
-        <button type="button" class="chip on" data-k="img">Criar uma imagem</button>
-        <button type="button" class="chip" data-k="nota">Anotar algo</button>
-        <button type="button" class="chip" data-k="cod">Ajudar com código</button>
-        <button type="button" class="chip" data-k="voz">Falar por voz</button>
-      </div>
-      <div class="try-win" aria-live="polite"><p class="msg you" id="try-q"></p><p class="msg ai" id="try-a"></p></div>
-    </div>
-  </section>
-
-  <!-- Recursos -->
   <section id="recursos" class="wrap section">
     <div class="head">
-      <h2>Tudo o que o N.E.X.U.S faz</h2>
-      <p>Um assistente completo que fica com você, não na nuvem de outra empresa.</p>
+      <h2>O que o N.E.X.U.S faz</h2>
+      <p>Um assistente completo, no seu computador e nas suas mãos.</p>
     </div>
     <div class="bento">
       <article class="card big">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></div>
-        <h3>Conversa natural</h3>
-        <p>Pergunte, peça para explicar de outro jeito e continue de onde parou. Use um modelo no seu PC pelo Ollama ou um provedor como o FreeLLMAPI.</p>
-        <div class="mini-chat" aria-hidden="true"><span>Me explica isso de um jeito mais simples?</span><span class="a">Claro. Pense assim…</span></div>
+        <h3>Conversa em português</h3>
+        <p>Pergunte, peça outro jeito de explicar e continue de onde parou. A IA é um modelo no seu PC, pelo Ollama, ou um serviço à sua escolha.</p>
+        <div class="mini-chat" aria-hidden="true"><span>quanto é 15% de 2.340?</span><span class="a">351</span></div>
       </article>
       <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
-        <h3>Voz e humor</h3>
-        <p>Diga “Nexus” e fale. Escolha a voz e o tom das respostas, do sério ao descontraído.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
+        <h3>Agenda e lembretes</h3>
+        <p>Crie falando do seu jeito, com repetição e exportação para o calendário.</p>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></div>
-        <h3>Geração de imagens</h3>
-        <p>Peça uma imagem e o pedido vai para o Stable Diffusion do seu servidor. Nada sai da sua rede.</p>
+        <h3>Imagens</h3>
+        <p>Usa o Stable Diffusion do seu servidor. Sem ele, pergunta se pode usar o Pollinations.ai, que é grátis e fica na internet.</p>
       </article>
       <article class="card">
         <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6M9 14h6M9 18h4"/></svg></div>
-        <h3>Notas e kit offline</h3>
-        <p>Anotações, listas e ferramentas que funcionam até sem internet.</p>
+        <h3>Notas, listas e cofre</h3>
+        <p>Ficam no aparelho e abrem sem internet. O cofre é cifrado com uma frase que só você sabe.</p>
       </article>
       <article class="card">
-        <div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-        <h3>Uma conta para cada pessoa</h3>
-        <p>Cada um da casa entra com o próprio usuário. O painel de administração pede código de verificação.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M14 7a4 4 0 0 0 5 5l-9 9-3-3 9-9M5 5l4 4"/></svg></div>
+        <h3>35 ferramentas</h3>
+        <p>Juros, regra de três, conversões, QR Code, senhas, datas, textos, JSON e outras.</p>
       </article>
       <article class="card wide">
-        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="4" cy="6" r="2"/><circle cx="20" cy="6" r="2"/><circle cx="4" cy="18" r="2"/><circle cx="20" cy="18" r="2"/><path d="m6 7 4 3m8-3-4 3m-8 7 4-3m8 3-4-3"/></svg></div>
-        <h3>Um servidor, todos os aparelhos</h3>
-        <p>Instale o servidor num PC e conecte os computadores e celulares da casa pelo Wi-Fi. Para usar fora de casa, use uma VPN ou HTTPS.</p>
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div>
+        <h3>Uma conta para cada pessoa</h3>
+        <p>Cada um da casa com o seu espaço. Quem cuida do servidor cria as contas, pode limitar o uso da IA e o servidor faz cópias de segurança sozinho.</p>
       </article>
+    </div>
+    <div class="phones">
+      <figure><img src="img/android-kit.webp" width="540" height="1200" loading="lazy" alt="Kit de ferramentas no Android"><figcaption>Kit no celular</figcaption></figure>
+      <figure><img src="img/android-agenda.webp" width="540" height="1200" loading="lazy" alt="Agenda no Android com lembretes e tempo de foco"><figcaption>Agenda e tempo de foco</figcaption></figure>
+      <figure class="wide"><img src="img/imagens.webp" width="1920" height="1200" loading="lazy" alt="Tela de imagens com um farol ao pôr do sol criado pelo N.E.X.U.S"><figcaption>Imagem criada pelo N.E.X.U.S com o Pollinations.ai</figcaption></figure>
     </div>
   </section>
 
-  <!-- Como instalar -->
   <section id="como-funciona" class="wrap section">
     <div class="head">
       <h2>Pronto em quatro passos</h2>
-      <p>Na ordem recomendada pelo guia de configuração, que vem junto com cada download.</p>
+      <p>O <a href="./guia/">guia completo</a> mostra cada tela e também vem em PDF dentro de cada download.</p>
     </div>
     <ol class="steps">
-      <li><span class="n">1</span><h3>Instale o Servidor</h3><p>No PC principal, que fica ligado. Na primeira vez, ative a conta de proprietário e guarde o código de recuperação.</p></li>
-      <li><span class="n">2</span><h3>Anote o endereço</h3><p>No menu Servidor aparece algo como <code>http://192.168.1.20:4182</code>. Use só esse endereço, sem <code>/api</code>.</p></li>
-      <li><span class="n">3</span><h3>Configure no ADM</h3><p>Crie uma conta para cada pessoa e escolha o motor de IA: Ollama ou uma API.</p></li>
-      <li><span class="n">4</span><h3>Conecte os aparelhos</h3><p>Instale o Desktop nos PCs e o APK nos celulares, toque em “Conectar ao N.E.X.U.S Servidor” e entre.</p></li>
+      <li><span class="n">1</span><h3>Instale o Servidor</h3><p>No PC que fica ligado. Ao abrir, crie a conta do dono e guarde bem a senha.</p></li>
+      <li><span class="n">2</span><h3>Escolha a IA</h3><p>Instale o <a href="https://ollama.com/download" rel="noopener">Ollama</a>. O N.E.X.U.S baixa o modelo com um toque (o recomendado tem 2 GB) ou usa a sua chave de API.</p></li>
+      <li><span class="n">3</span><h3>Ligue os aparelhos</h3><p>No celular ou noutro PC, abra o aplicativo e toque em “Procurar na minha rede”. O código está na tela Servidor.</p></li>
+      <li><span class="n">4</span><h3>Converse</h3><p>Escreva ou fale. Longe do servidor, cálculos, notas, listas, agenda e ferramentas continuam a funcionar.</p></li>
     </ol>
   </section>
 
-  <!-- Downloads -->
   <section id="downloads" class="section">
     <div class="wrap">
       <div class="head">
         <h2>Baixe o N.E.X.U.S</h2>
-        <p>Cada download traz o instalador e o guia de configuração em PDF, num arquivo .zip.</p>
+        <p>Grátis e sem cadastro. O .zip traz o instalador e o guia em PDF; se preferir, baixe só o instalador.</p>
       </div>
       <div class="downloads">
-        <article class="dl featured" data-id="servidor">
+        <article class="dl featured">
           <span class="badge">Comece por aqui</span>
           <div class="dl-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 7h.01M7 17h.01"/></svg></div>
           <h3>Servidor</h3>
-<p class="ver">Versão 3.0.0 · Windows 10/11</p>
-          <p>Para o PC que fica ligado. Guarda as contas e atende todos os aparelhos da casa.</p>
-          <ul class="incl"><li>Instalador do Servidor</li><li>Guia de configuração (PDF)</li></ul>
-          <a class="btn" href="#downloads">Baixar Servidor</a>
-          <p class="size" aria-live="polite"></p>
+          <p class="ver">Versão 3.0.1 · Windows 10 e 11</p>
+          <p>Para o PC principal. Já inclui tudo para conversar nele e atende os outros aparelhos.</p>
+          <a class="btn" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-3.0.1.zip" download>Baixar o Servidor</a>
+          <p class="size">ZIP com 137,0 MB · <a href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-Instalador-3.0.1.exe" download>só o instalador (.exe, 136,9 MB)</a></p>
         </article>
-        <article class="dl" data-id="desktop">
+        <article class="dl">
           <div class="dl-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></div>
           <h3>Desktop</h3>
-<p class="ver">Versão 3.0.0 · Windows 10/11</p>
-          <p>O app para os outros computadores. É só instalar e conectar ao endereço do servidor.</p>
-          <ul class="incl"><li>Instalador do Desktop</li><li>Guia de configuração (PDF)</li></ul>
-          <a class="btn" href="#downloads">Baixar Desktop</a>
-          <p class="size" aria-live="polite"></p>
+          <p class="ver">Versão 3.0.1 · Windows 10 e 11</p>
+          <p>Para os outros computadores da casa. Não instale no mesmo PC do Servidor: ele já tem tudo.</p>
+          <a class="btn" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-3.0.1.zip" download>Baixar o Desktop</a>
+          <p class="size">ZIP com 124,0 MB · <a href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-Instalador-3.0.1.exe" download>só o instalador (.exe, 123,9 MB)</a></p>
         </article>
-        <article class="dl" data-id="android">
+        <article class="dl">
           <div class="dl-ico"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
           <h3>Android</h3>
-<p class="ver">Versão 3.0.0 · Android 7.0 ou mais novo</p>
-          <p>Conversa, voz, notas e ferramentas no celular. Escolha o endereço do servidor nas Preferências; ele não vem fixado em um IP.</p>
-          <ul class="incl"><li>Aplicativo APK</li><li>Guia de configuração (PDF)</li></ul>
-          <a class="btn" href="#downloads">Baixar Android</a>
-          <p class="size" aria-live="polite"></p>
+          <p class="ver">Versão 3.0.1 · Android 7.0 ou mais novo</p>
+          <p>Para celulares e tablets. Abra esta página no celular e baixe o aplicativo direto.</p>
+          <a class="btn" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-3.0.1.apk" download>Baixar o aplicativo</a>
+          <p class="size">APK com 6,3 MB · <a href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-3.0.1.zip" download>ZIP com o guia (6,1 MB)</a></p>
         </article>
       </div>
-<section id="arquivo" class="archive" aria-labelledby="archive-title">
-  <div class="archive-head">
-    <div><p class="archive-kicker">Histórico de versões</p><h3 id="archive-title">Precisa de uma versão anterior?</h3><p>Escolha a plataforma e baixe uma versão já publicada.</p></div>
-    <label class="archive-search"><span class="sr">Buscar por versão</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="archive-search" type="search" placeholder="Buscar versão" autocomplete="off"></label>
-  </div>
-  <div class="archive-tabs" role="tablist" aria-label="Plataforma para versões anteriores">
-    <button type="button" role="tab" id="archive-tab-android" aria-selected="true" aria-controls="archive-panel" data-platform="android">Android</button>
-    <button type="button" role="tab" id="archive-tab-desktop" aria-selected="false" aria-controls="archive-panel" data-platform="desktop" tabindex="-1">Desktop</button>
-    <button type="button" role="tab" id="archive-tab-server" aria-selected="false" aria-controls="archive-panel" data-platform="servidor" tabindex="-1">Servidor</button>
-  </div>
-  <div id="archive-panel" role="tabpanel" aria-labelledby="archive-tab-android">
-    <div id="archive-list" class="archive-list"></div>
-    <p id="archive-empty" class="archive-empty" hidden>Nenhuma versão corresponde à busca.</p>
-    <p id="archive-count" class="archive-count" aria-live="polite"></p>
-  </div>
-  <p class="archive-note">Versões antigas podem não ter os ajustes mais recentes. Se não precisar de uma build específica, use a versão atual acima.</p>
-</section>
       <div class="notice">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17h.01"/></svg>
         <div>
           <h3>Antes de instalar</h3>
-          <p>Abra o .zip e execute o instalador. O Windows pode mostrar um aviso porque os instaladores ainda não têm assinatura digital: confira se o arquivo veio deste site e clique em <i>Mais informações</i> e <i>Executar assim mesmo</i>.</p>
-<p>No Android, abra o APK e permita a instalação para o app de arquivos. A versão 3.0.0 mantém a assinatura da versão anterior e pode atualizar o app sem removê-lo.</p>
+          <p><b>Windows.</b> Os instaladores ainda não têm assinatura digital paga, por isso o Windows pode mostrar “O Windows protegeu o computador”. Confira se o arquivo veio desta página, toque em <i>Mais informações</i> e em <i>Executar assim mesmo</i>.</p>
+          <p><b>Android.</b> Abra o APK e permita a instalação para o aplicativo que o abriu. A versão 3.0.1 instala por cima de qualquer versão publicada aqui, da 1.8 em diante, e guarda os seus dados.</p>
+          <details class="hashes"><summary>Conferir os arquivos (SHA-256)</summary>
+            <p>No PowerShell: <code>Get-FileHash arquivo.exe</code>. O resultado tem de ser igual a:</p>
+            <dl><div><dt>NEXUS-Servidor-Instalador-3.0.1.exe</dt><dd><code>cead64897b70b7fdf96e9aad029680b2d76a2d545ca21e5f56af7381fafa5614</code></dd></div><div><dt>NEXUS-Servidor-3.0.1.zip</dt><dd><code>0f3f8d989e26a40e8255b50e71eab1b466a67f620380f9c311f7ffcaeff240c7</code></dd></div><div><dt>NEXUS-Desktop-Instalador-3.0.1.exe</dt><dd><code>ffd66c21af8d8bfd2849d282aec35a60c8ac8c39cd0d5efd48da843b98ab2f71</code></dd></div><div><dt>NEXUS-Desktop-3.0.1.zip</dt><dd><code>a4df9e1224f2fb128e01541e5d00710d289187973be975f1422bf50f83331db7</code></dd></div><div><dt>NEXUS-Android-3.0.1.apk</dt><dd><code>8fccd0b4c2d22f26ce82275bb110af8efe2224146cd57a2ea1a2b95932c862ee</code></dd></div><div><dt>NEXUS-Android-3.0.1.zip</dt><dd><code>86142d0479ba70c79c56adcc2085414d80d674eeafec69a720cf4746c28c787b</code></dd></div></dl>
+            <p>Certificado do APK (SHA-256): <code>a6619adad5b1e6baf753a7892edcfec44802ac0689321de42cf55cf1ea76b77d</code></p>
+          </details>
         </div>
       </div>
+
+      <section id="arquivo" class="archive" aria-labelledby="archive-title">
+        <div class="archive-head">
+          <div><p class="archive-kicker">Histórico</p><h3 id="archive-title">Precisa de uma versão anterior?</h3><p>Só para quem precisa de uma versão específica: as antigas não têm as correções atuais.</p></div>
+          <label class="archive-search" hidden><span class="sr">Buscar por versão</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="archive-search" type="search" placeholder="Buscar versão" autocomplete="off"></label>
+        </div>
+        <details open><summary>Android <small>19 versões</small></summary><div class="archive-list"><a class="archive-row" data-busca="android 3.0.0" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-3.0.0.zip" download><span class="archive-row-copy"><strong>Android 3.0.0</strong><span>ZIP · 5,5 MB · tem um defeito: as perguntas à IA falham</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9.6" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.6.zip" download><span class="archive-row-copy"><strong>Android 2.9.6</strong><span>ZIP · 6,5 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9.5" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.5.zip" download><span class="archive-row-copy"><strong>Android 2.9.5</strong><span>ZIP · 6,6 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9.4" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.4.zip" download><span class="archive-row-copy"><strong>Android 2.9.4</strong><span>ZIP · 6,5 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9.3" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.3.apk" download><span class="archive-row-copy"><strong>Android 2.9.3</strong><span>APK · 5,6 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9.2" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.2.apk" download><span class="archive-row-copy"><strong>Android 2.9.2</strong><span>APK · 5,6 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9.1" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.1.apk" download><span class="archive-row-copy"><strong>Android 2.9.1</strong><span>APK · 5,6 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.9" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.9.apk" download><span class="archive-row-copy"><strong>Android 2.9</strong><span>APK · 5,6 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.8" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.8.apk" download><span class="archive-row-copy"><strong>Android 2.8</strong><span>APK · 5,6 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.7" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.7.apk" download><span class="archive-row-copy"><strong>Android 2.7</strong><span>APK · 7,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.6" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.6.apk" download><span class="archive-row-copy"><strong>Android 2.6</strong><span>APK · 7,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.5" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.5.apk" download><span class="archive-row-copy"><strong>Android 2.5</strong><span>APK · 7,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.4" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.4.apk" download><span class="archive-row-copy"><strong>Android 2.4</strong><span>APK · 7,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.3" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.3.apk" download><span class="archive-row-copy"><strong>Android 2.3</strong><span>APK · 7,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.2" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.2.apk" download><span class="archive-row-copy"><strong>Android 2.2</strong><span>APK · 7,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.1" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.1.apk" download><span class="archive-row-copy"><strong>Android 2.1</strong><span>APK · 7,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 2.0" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-2.0.apk" download><span class="archive-row-copy"><strong>Android 2.0</strong><span>APK · 7,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 1.9" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-1.9.apk" download><span class="archive-row-copy"><strong>Android 1.9</strong><span>APK · 7,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="android 1.8" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Android-1.8.apk" download><span class="archive-row-copy"><strong>Android 1.8</strong><span>APK · 7,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a></div></details>
+        <details><summary>Desktop <small>6 versões</small></summary><div class="archive-list"><a class="archive-row" data-busca="desktop 3.0.0" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-3.0.0.zip" download><span class="archive-row-copy"><strong>Desktop 3.0.0</strong><span>ZIP · 123,5 MB · tem um defeito: as perguntas à IA falham</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="desktop 1.0.12" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-1.0.12.zip" download><span class="archive-row-copy"><strong>Desktop 1.0.12</strong><span>ZIP · 164,0 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="desktop 1.0.11" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-1.0.11.zip" download><span class="archive-row-copy"><strong>Desktop 1.0.11</strong><span>ZIP · 164,0 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="desktop 1.0.10" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-1.0.10.zip" download><span class="archive-row-copy"><strong>Desktop 1.0.10</strong><span>ZIP · 164,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="desktop 1.0.9" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-1.0.9.zip" download><span class="archive-row-copy"><strong>Desktop 1.0.9</strong><span>ZIP · 164,0 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="desktop 1.0.7" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Desktop-1.0.7.zip" download><span class="archive-row-copy"><strong>Desktop 1.0.7</strong><span>ZIP · 159,4 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a></div></details>
+        <details><summary>Servidor <small>6 versões</small></summary><div class="archive-list"><a class="archive-row" data-busca="servidor 3.0.0" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-3.0.0.zip" download><span class="archive-row-copy"><strong>Servidor 3.0.0</strong><span>ZIP · 136,5 MB · tem um defeito: as perguntas à IA falham</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="servidor 1.8.13" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-1.8.13.zip" download><span class="archive-row-copy"><strong>Servidor 1.8.13</strong><span>ZIP · 164,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="servidor 1.8.12" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-1.8.12.zip" download><span class="archive-row-copy"><strong>Servidor 1.8.12</strong><span>ZIP · 164,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="servidor 1.8.11" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-1.8.11.zip" download><span class="archive-row-copy"><strong>Servidor 1.8.11</strong><span>ZIP · 164,2 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="servidor 1.8.10" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-1.8.10.zip" download><span class="archive-row-copy"><strong>Servidor 1.8.10</strong><span>ZIP · 164,1 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a><a class="archive-row" data-busca="servidor 1.8.7" href="https://github.com/miguelmgomes77-ai/nexus-downloads/releases/download/atual/NEXUS-Servidor-1.8.7.zip" download><span class="archive-row-copy"><strong>Servidor 1.8.7</strong><span>ZIP · 159,5 MB</span></span><span class="archive-row-action"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg><span>Baixar</span></span></a></div></details>
+        <p id="archive-empty" class="archive-empty" hidden>Nenhuma versão corresponde à busca.</p>
+      </section>
     </div>
   </section>
 
-  <!-- Qual IA -->
   <section class="wrap section">
     <div class="head">
       <h2>Qual IA usar?</h2>
-      <p>Você escolhe no servidor, em ADM &gt; Sistema. Dá para trocar quando quiser.</p>
+      <p>Você escolhe no servidor, em ADM → Inteligência artificial, e troca quando quiser.</p>
     </div>
     <div class="versus">
       <article class="vs">
         <h3>Ollama, no seu PC</h3>
-        <p>O modelo roda no computador do servidor. Funciona sem internet e nada sai de casa.</p>
-        <ul><li>Instale o Ollama e baixe um modelo</li><li>Informe o nome exato, como <code>llama3.2:latest</code></li><li>Precisa de mais memória no servidor</li></ul>
+        <p>O modelo roda no computador do servidor. Depois de baixado, funciona sem internet, e as conversas não saem da sua casa.</p>
+        <ul><li>Instale o Ollama; o N.E.X.U.S baixa o modelo</li><li>Comece pelo Llama 3.2 (2 GB)</li><li>Quanto mais memória, melhor o modelo que cabe</li></ul>
       </article>
       <div class="or" aria-hidden="true">ou</div>
       <article class="vs">
-        <h3>API ou FreeLLMAPI</h3>
-        <p>O texto é processado pelo provedor que você configurar. Mais leve para o PC.</p>
-        <ul><li>Informe a URL, o modelo e sua chave</li><li>Precisa de internet</li><li>Limites e custos dependem do provedor</li></ul>
+        <h3>Uma API ou o FreeLLMAPI</h3>
+        <p>O texto da conversa vai para o serviço que você configurar. É mais leve para o PC.</p>
+        <ul><li>Informe o endereço, o modelo e a sua chave</li><li>Precisa de internet</li><li>Limites, custos e privacidade são os do serviço</li></ul>
       </article>
     </div>
   </section>
 
-  <!-- Privacidade -->
   <section id="privacidade" class="wrap section">
     <div class="privacy">
-      <div><span class="eyebrow">Privacidade</span><h2>Seus dados ficam <span class="gold">com você.</span></h2><p class="lead2">O N.E.X.U.S roda num servidor seu. Sem assinatura e sem depender da nuvem de outra empresa.</p></div>
+      <div><span class="eyebrow">Privacidade</span><h2>Você decide <span class="gold">o que sai de casa.</span></h2><p class="lead2">Não há conta na internet, nem servidor nosso no meio. O que você escreve fica nos seus aparelhos e no servidor da sua casa.</p><p><a href="./privacidade/">Ler a página de privacidade</a></p></div>
       <div class="pv-list">
-        <div class="pv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10H3z"/><path d="M9 21v-6h6v6"/></svg></div><div><h3>Na sua rede</h3><p>Conversas e notas ficam no servidor da sua casa.</p></div></div>
-        <div class="pv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><div><h3>Uma conta por pessoa</h3><p>Cada um da casa entra com o próprio usuário.</p></div></div>
-        <div class="pv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div><h3>Administração protegida</h3><p>O painel ADM pede código de verificação.</p></div></div>
+        <div class="pv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8v10H3z"/><path d="M9 21v-6h6v6"/></svg></div><div><h3>Fica no aparelho</h3><p>Conversas, notas, listas, agenda e cofre. Só vão para o seu servidor se você ligar a sincronização.</p></div></div>
+        <div class="pv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></div><div><h3>Vai ao seu servidor</h3><p>As perguntas à IA. Com o Ollama, elas são respondidas ali mesmo.</p></div></div>
+        <div class="pv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18"/></svg></div><div><h3>Só sai com o seu sim</h3><p>Pesquisa, notícias, tempo, câmbio, tradutor externo, imagem na nuvem e IA por API. O N.E.X.U.S diz o nome do serviço antes.</p></div></div>
       </div>
     </div>
   </section>
 
-  <!-- Requisitos -->
   <section id="requisitos" class="section band">
     <div class="wrap">
       <div class="head">
-        <h2>Requisitos do sistema</h2>
-        <p>Escolha o aparelho para ver o que ele precisa.</p>
+        <h2>O que você precisa ter</h2>
+        <p>Não sabe se o seu PC aguenta? Comece com o modelo pequeno: dá para trocar depois.</p>
       </div>
-      <div class="tabs" role="tablist" aria-label="Aparelhos">
-        <button role="tab" id="t-desk" aria-controls="p-desk" aria-selected="true">Computador</button>
-        <button role="tab" id="t-serv" aria-controls="p-serv" aria-selected="false" tabindex="-1">Servidor</button>
+      <div class="tabs" role="tablist" aria-label="Aparelhos" hidden>
+        <button role="tab" id="t-serv" aria-controls="p-serv" aria-selected="true">Servidor</button>
+        <button role="tab" id="t-desk" aria-controls="p-desk" aria-selected="false" tabindex="-1">Desktop</button>
         <button role="tab" id="t-and" aria-controls="p-and" aria-selected="false" tabindex="-1">Android</button>
         <button role="tab" id="t-ia" aria-controls="p-ia" aria-selected="false" tabindex="-1">IA no PC</button>
       </div>
       <div class="panels">
-        <div class="panel" role="tabpanel" id="p-desk" aria-labelledby="t-desk">
+        <div class="panel" id="p-serv" aria-labelledby="t-serv">
+          <h3 class="panel-title">Servidor</h3>
           <dl class="spec">
             <div><dt>Sistema</dt><dd>Windows 10 ou 11, 64 bits</dd></div>
-            <div><dt>Memória</dt><dd>8 GB recomendado <small>4 GB no mínimo</small></dd></div>
-            <div><dt>Processador</dt><dd>x64 com 2 núcleos ou mais</dd></div>
-            <div><dt>Vídeo</dt><dd>Placa integrada já basta</dd></div>
-            <div><dt>Espaço</dt><dd>1 GB livre <small>o app ocupa cerca de 520 MB</small></dd></div>
-            <div><dt>Rede</dt><dd>Mesmo Wi-Fi ou cabo do servidor</dd></div>
+            <div><dt>Memória</dt><dd>8 GB <small>16 GB ou mais para modelos maiores</small></dd></div>
+            <div><dt>Espaço</dt><dd>1 GB para o programa <small>e de 2 GB para cima por modelo de IA</small></dd></div>
+            <div><dt>Placa de vídeo</dt><dd>Não é obrigatória <small>com uma, a IA responde muito mais depressa</small></dd></div>
+            <div><dt>Ligado</dt><dd>Enquanto os outros aparelhos usam a IA</dd></div>
           </dl>
         </div>
-        <div class="panel" role="tabpanel" id="p-serv" aria-labelledby="t-serv" hidden>
+        <div class="panel" id="p-desk" aria-labelledby="t-desk">
+          <h3 class="panel-title">Desktop</h3>
           <dl class="spec">
             <div><dt>Sistema</dt><dd>Windows 10 ou 11, 64 bits</dd></div>
-            <div><dt>Memória</dt><dd>8 GB no mínimo <small>16 GB se várias pessoas usarem ao mesmo tempo</small></dd></div>
-            <div><dt>Processador</dt><dd>x64 com 4 núcleos para vários aparelhos</dd></div>
-            <div><dt>Espaço</dt><dd>SSD com 1 GB livre <small>o banco cresce com o uso</small></dd></div>
-            <div><dt>Ligado</dt><dd>Enquanto os outros aparelhos usam</dd></div>
-            <div><dt>Imagens</dt><dd>Stable Diffusion com <code>--api</code> na porta 7860 <small>placa de vídeo dedicada recomendada</small></dd></div>
+            <div><dt>Memória</dt><dd>4 GB</dd></div>
+            <div><dt>Espaço</dt><dd>1 GB livre</dd></div>
+            <div><dt>Rede</dt><dd>A mesma do servidor <small>ou uma VPN, como o Tailscale</small></dd></div>
           </dl>
         </div>
-        <div class="panel" role="tabpanel" id="p-and" aria-labelledby="t-and" hidden>
+        <div class="panel" id="p-and" aria-labelledby="t-and">
+          <h3 class="panel-title">Android</h3>
           <dl class="spec">
-            <div><dt>Sistema</dt><dd>Android 7.0 ou mais novo <small>o Android 15 funciona</small></dd></div>
-            <div><dt>Memória</dt><dd>4 GB recomendado <small>6 GB ou mais dá folga</small></dd></div>
-            <div><dt>Espaço</dt><dd>500 MB livres <small>o APK tem 5,4 MB</small></dd></div>
-            <div><dt>Sem internet</dt><dd>Notas, listas e ferramentas funcionam <small>as respostas da IA vêm do servidor</small></dd></div>
-            <div><dt>Microfone</dt><dd>Permissão de microfone para falar com ele</dd></div>
+            <div><dt>Sistema</dt><dd>Android 7.0 ou mais novo</dd></div>
+            <div><dt>Componente</dt><dd>Android System WebView atualizado <small>vem no telefone e atualiza pela Play Store; tem de ser a versão 111, de 2023, ou mais nova</small></dd></div>
+            <div><dt>Espaço</dt><dd>50 MB livres</dd></div>
+            <div><dt>Permissões</dt><dd>Microfone e notificações <small>só são pedidas quando você usa a voz ou cria um aviso</small></dd></div>
           </dl>
         </div>
-        <div class="panel" role="tabpanel" id="p-ia" aria-labelledby="t-ia" hidden>
+        <div class="panel" id="p-ia" aria-labelledby="t-ia">
+          <h3 class="panel-title">IA no PC</h3>
           <dl class="spec">
-            <div><dt>Memória</dt><dd>16 GB e SSD para um modelo pequeno</dd></div>
-            <div><dt>Placa de vídeo</dt><dd>Opcional <small>sem ela funciona, mas responde mais devagar</small></dd></div>
-            <div><dt>Modelos grandes</dt><dd>27B (cerca de 18 GB) <small>precisa de bem mais memória e placa de vídeo dedicada</small></dd></div>
-            <div><dt>Instalação</dt><dd>Ollama e modelos são instalados à parte</dd></div>
+            <div><dt>Llama 3.2 de 1B</dt><dd>4 GB de memória <small>baixa 1,3 GB</small></dd></div>
+            <div><dt>Llama 3.2 de 3B</dt><dd>8 GB de memória <small>baixa 2 GB; é o recomendado</small></dd></div>
+            <div><dt>Modelos de 7B</dt><dd>16 GB de memória <small>baixam perto de 5 GB e escrevem melhor</small></dd></div>
           </dl>
-          <p class="example">Exemplo: um notebook com i7-8550U, 32 GB e vídeo integrado roda bem o servidor e modelos pequenos, mas não é indicado para modelos de 27B nem para imagens pesadas.</p>
+          <p class="example">Exemplo: um notebook com i7-8550U e sem placa de vídeo responde com o Llama 3.2 de 3B; uma resposta média leva de 15 a 60 segundos.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Novidades -->
   <section id="novidades" class="wrap section">
     <div class="head">
-      <h2>Novidades</h2>
-      <p>O que mudou nas últimas versões.</p>
+      <h2>O que mudou em cada versão</h2>
     </div>
     <ol class="timeline">
-<li><span class="tag">N.E.X.U.S 3.0 · Servidor, Desktop e Android</span><h3>Nova interface, Nexus Code, plugins e acessibilidade</h3><p>Visual renovado em tons quentes, com respostas formatadas e blocos de código que podem ser copiados, baixados e pré-visualizados. O modo Nexus Code ajuda a explicar, revisar, corrigir e testar código. Há um catálogo de plugins, importação por endereço HTTPS e opções de acessibilidade: fonte para dislexia, texto maior, alto contraste, movimento reduzido e atalhos de teclado. O Android 3.0.0 atualiza por cima da 2.9.6 sem desinstalar.</p></li>
-<li><span class="tag">Servidor 1.8.13 · Desktop 1.0.12</span><h3>Imagens e Desktop corrigido</h3><p>O Servidor gera imagens pelo Pollinations.ai quando o Stable Diffusion local não está instalado. O Desktop deixou de fechar sozinho com o Servidor aberto, mostra a versão nova logo após atualizar e recebeu as mesmas correções do Android: calculadora, idioma, tradução, lista offline e reconexão automática.</p></li>
-<li><span class="tag">Android 2.9.6</span><h3>Plugins legíveis no tema Claro</h3><p>O cartão de Plugins nas Configurações voltou a ficar legível no tema Claro. Atualiza por cima da 2.9.5 sem desinstalar.</p></li>
-<li><span class="tag">Android 2.9.5</span><h3>Correções no Android</h3><p>O app fica Online sozinho ao abrir, a Lista offline guarda itens, a tradução deixou de dar erro, a calculadora entende “15% de 2.340” e perguntas com texto extra, o português é reconhecido corretamente e o tema Claro ficou legível nas Configurações. Atualiza por cima da 2.9.4 sem desinstalar.</p></li>
-<li><span class="tag">Servidor 1.8.12 · Desktop 1.0.11 · Android 2.9.4</span><h3>Versões atuais e histórico de downloads</h3><p>Os três aplicativos foram atualizados. O Android 2.9.4 preserva a assinatura anterior e pode ser instalado por cima da versão 2.9.3. A nova área de versões anteriores reúne builds antigas para reinstalação.</p></li>
-      <li><span class="tag">Android 2.4</span><h3>Reconfigurar servidor no celular</h3><p>O botão N.E.X.U.S abre o painel de recursos, com “Reconfigurar servidor” sempre à mão. O endereço novo é testado antes de ser salvo: se não responder, o formulário mostra o erro e deixa tentar de novo. “Apagar endereço salvo” limpa uma configuração errada sem apagar o app nem seus dados.</p></li>
-      <li><span class="tag">Servidor 1.8.3 · Desktop 1.0.3</span><h3>Mais leve em segundo plano</h3><p>O controle de tempo da sessão não acorda mais a tela a cada segundo. O app gasta menos enquanto você usa.</p></li>
-      <li><span class="tag">Android 2.2</span><h3>Visual preto e dourado no celular</h3><p>Notas, Kit offline e Ferramentas ganharam o novo visual. O painel de voz, humor e imagens fala direto com o servidor.</p></li>
-      <li><span class="tag">Servidor 1.8.2</span><h3>Imagens direto no gerador</h3><p>Pedidos de imagem vão direto para o Stable Diffusion, sem passar pelo modelo de texto.</p></li>
+      <li><span class="tag">3.0.1 · Servidor, Desktop e Android</span><h3>A maior atualização até agora</h3><p>A IA voltou a responder a todas as perguntas (a 3.0.0 falhava). Lembretes que tocam com o aplicativo fechado, busca do servidor na rede, código de acesso e convites por QR Code, conversa por voz e botão de assistente no Android, leitura de PDF, pesquisa com fontes, notícias, tempo e câmbio, sincronização por conta, cofre cifrado, kit com 35 ferramentas, aviso antes de enviar algo para fora e atualização conferida. Atualiza por cima e guarda os seus dados.</p></li>
+      <li><span class="tag">3.0.0 · Servidor, Desktop e Android</span><h3>Nova interface e Nexus Code</h3><p>Visual renovado, blocos de código, plugins e opções de acessibilidade: fonte para dislexia, texto maior, alto contraste e movimento reduzido.</p></li>
+      <li><span class="tag">Servidor 1.8.13 · Desktop 1.0.12 · Android 2.9.6</span><h3>Imagens e correções</h3><p>Imagens pelo Pollinations.ai quando não há Stable Diffusion, Desktop e Servidor abertos ao mesmo tempo e tema claro legível.</p></li>
+      <li><span class="tag">Android 2.9.5</span><h3>Ligação automática</h3><p>O aplicativo passou a ligar sozinho ao abrir, e a lista, a tradução e a calculadora foram corrigidas.</p></li>
     </ol>
   </section>
 
-  <!-- Cadastro -->
   <section id="atualizacoes" class="wrap section">
     <div class="signup">
       <div class="signup-glow" aria-hidden="true"></div>
       <div class="signup-text">
         <span class="core sm" aria-hidden="true">✦</span>
-        <h2>Fique por dentro</h2>
-        <p>Cadastre seu e-mail e avisamos quando sair versão nova. Sem propaganda.</p>
+        <h2>Receba as versões novas</h2>
+        <p>Um e-mail quando sair uma versão. Nada mais, e cada mensagem traz o link para sair.</p>
       </div>
-      <form id="signup" novalidate>
+      <noscript><p>O cadastro precisa do JavaScript ligado neste navegador. O aplicativo também avisa das versões novas, sem e-mail.</p></noscript>
+      <form id="signup" method="post" novalidate hidden>
         <label class="trap" aria-hidden="true">Deixe este campo vazio<input name="company" tabindex="-1" autocomplete="off"></label>
         <label class="field-label" for="email">Seu e-mail</label>
         <div class="fields">
-          <input id="email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com">
+          <input id="email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" aria-describedby="status">
           <button class="btn" type="submit">Cadastrar e-mail</button>
         </div>
-        <label class="consent"><input name="consent" type="checkbox" required><span>Quero receber as novidades do N.E.X.U.S por e-mail. Posso cancelar quando quiser.</span></label>
+        <label class="consent"><input name="consent" type="checkbox" required><span>Quero receber os avisos de versão por e-mail. Li a <a href="./privacidade/#email">página de privacidade</a> e posso cancelar quando quiser.</span></label>
         <div class="status" id="status" role="status" aria-live="polite"></div>
       </form>
     </div>
   </section>
 
-  <!-- Ajuda -->
   <section id="ajuda" class="wrap section">
     <div class="head">
-      <h2>Precisa de ajuda?</h2>
-      <p>Os problemas mais comuns e como resolver. O guia completo vem junto com cada download.</p>
+      <h2>Perguntas comuns</h2>
+      <p>O passo a passo está no <a href="./guia/">guia</a>.</p>
     </div>
     <div class="faq">
-      <details><summary>O app não conecta ao servidor</summary><p>Confira se o servidor está aberto, se o endereço e a porta estão certos (sem <code>/api</code>) e se os dois aparelhos estão no mesmo Wi-Fi. Se o Windows perguntar sobre a rede, permita só em redes privadas.</p></details>
-      <details><summary>A IA diz que a fonte está indisponível</summary><p>Veja se o Ollama está rodando com o modelo baixado, ou se a URL e a chave da API estão corretas em ADM &gt; Sistema. Com API, o servidor precisa de internet.</p></details>
-<details><summary>O APK não instala</summary><p>O Android 3.0.0 atualiza por cima da versão anterior do N.E.X.U.S sem desinstalar. Se o Android bloquear o APK, confira se o arquivo terminou de baixar e permita a instalação para o app que abriu o arquivo. As versões anteriores ficam no arquivo de downloads.</p></details>
-      <details><summary>O microfone ou a voz não funcionam</summary><p>Permita o microfone no sistema e escolha a fonte de voz em Configurações &gt; Voz e diálogo. A palavra “Nexus” só funciona com o app aberto.</p></details>
-      <details><summary>A imagem não é gerada</summary><p>O Stable Diffusion WebUI precisa estar aberto no servidor, iniciado com <code>--api</code>, com um modelo carregado e na porta 7860. A imagem pode levar alguns minutos.</p></details>
-      <details><summary>Cadastrei meu e-mail. Quando recebo algo?</summary><p>Você recebe um e-mail sempre que sair uma versão nova. Se não aparecer, olhe também a caixa de spam.</p></details>
-      <details><summary>Dá para usar fora de casa?</summary><p>Dá, com uma VPN ou publicando o servidor com HTTPS. Um endereço 192.168.x.x só funciona dentro da sua rede.</p></details>
+      <details><summary>É grátis mesmo? Tem limite?</summary><p>É grátis e sem assinatura. O N.E.X.U.S não limita as perguntas; quem cuida do servidor pode definir um limite por pessoa em ADM → Inteligência artificial. Se você usar uma API paga, o custo é o do serviço.</p></details>
+      <details><summary>Preciso de internet?</summary><p>Só para instalar. Com o Ollama, a IA responde sem internet, e o celular fala com o PC pelo Wi-Fi da casa. Pesquisa, notícias, tempo, câmbio e imagens na nuvem precisam dela.</p></details>
+      <details><summary>O celular não acha o servidor</summary><p>Veja se o N.E.X.U.S Servidor está aberto no PC e se os dois estão no mesmo Wi-Fi. Se o Windows perguntar, permita em redes privadas. Também pode escrever o endereço que aparece na tela Servidor, como <code>192.168.1.20:4182</code>.</p></details>
+      <details><summary>A IA não responde ou demora</summary><p>Veja se o Ollama está aberto e se há um modelo baixado em ADM → Inteligência artificial. Num PC sem placa de vídeo, a primeira resposta pode levar um minuto; as seguintes são mais rápidas.</p></details>
+      <details><summary>O Android não instala o aplicativo</summary><p>Confira se o arquivo terminou de baixar e permita a instalação para o aplicativo que o abriu. Se ele falar em conflito de pacote, o N.E.X.U.S instalado não veio desta página: desinstale-o e instale este.</p></details>
+      <details><summary>Posso usar fora de casa?</summary><p>Pode, com uma VPN como o Tailscale instalada no PC e no celular. Não abra a porta do servidor direto para a internet.</p></details>
+      <details><summary>Dá para chamar por “Nexus”?</summary><p>Dá, no Android, no Chrome e no Edge, com a tela de voz aberta. O microfone não fica ouvindo com o aplicativo fechado.</p></details>
+      <details><summary>Quero cancelar os e-mails</summary><p>Toque no link de cancelar que vem em cada mensagem.</p></details>
     </div>
   </section>
 
@@ -413,13 +399,13 @@
 <footer class="foot">
   <div class="wrap foot-in">
     <a class="brand small" href="./"><span class="core xs" aria-hidden="true">✦</span> N.E.X.U.S</a>
-<nav aria-label="Rodapé"><a href="#downloads">Downloads atuais</a><a href="#arquivo">Versões anteriores</a><a href="#requisitos">Requisitos</a><a href="#atualizacoes">Novidades por e-mail</a><a href="#ajuda">Ajuda</a></nav>
+    <nav aria-label="Rodapé"><a href="./experimentar/">Experimentar</a><a href="#downloads">Downloads</a><a href="./guia/">Guia</a><a href="./privacidade/">Privacidade</a><a href="#arquivo">Versões anteriores</a><a href="#ajuda">Ajuda</a></nav>
     <p class="foot-tag">Sua IA, na sua casa.</p>
-    <span class="copy">© <span id="year">2026</span> N.E.X.U.S</span>
-    <p class="legal-small" style="flex-basis:100%;text-align:center;font-size:11px;line-height:1.6;color:#b8ae97;margin:14px 0 0"><a href="termos.html" style="color:#d8c99a">Termos de Uso</a> · <a href="privacidade.html" style="color:#d8c99a">Política de Privacidade</a> · <a href="cookies.html" style="color:#d8c99a">Cookies</a></p>
+    <button id="partilhar" class="btn glass" type="button" hidden>Partilhar o N.E.X.U.S</button>
+    <span class="copy">© 2026 N.E.X.U.S</span>
   </div>
 </footer>
 <button id="topo" type="button" aria-label="Voltar ao topo">↑</button>
-<script src="site.js" defer></script>
+<script src="pagina.js?v=3.0.1" defer></script>
 </body>
 </html>

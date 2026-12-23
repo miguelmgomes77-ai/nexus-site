@@ -1,0 +1,6 @@
+cead64897b70b7fdf96e9aad029680b2d76a2d545ca21e5f56af7381fafa5614  NEXUS-Servidor-Instalador-3.0.1.exe
+0f3f8d989e26a40e8255b50e71eab1b466a67f620380f9c311f7ffcaeff240c7  NEXUS-Servidor-3.0.1.zip
+ffd66c21af8d8bfd2849d282aec35a60c8ac8c39cd0d5efd48da843b98ab2f71  NEXUS-Desktop-Instalador-3.0.1.exe
+a4df9e1224f2fb128e01541e5d00710d289187973be975f1422bf50f83331db7  NEXUS-Desktop-3.0.1.zip
+8fccd0b4c2d22f26ce82275bb110af8efe2224146cd57a2ea1a2b95932c862ee  NEXUS-Android-3.0.1.apk
+86142d0479ba70c79c56adcc2085414d80d674eeafec69a720cf4746c28c787b  NEXUS-Android-3.0.1.zip

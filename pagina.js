@@ -22,7 +22,7 @@ if(toggle&&menu){
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches
 if(!calm&&'IntersectionObserver' in window){
   const seen=new IntersectionObserver(list=>{for(const e of list)if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}},{threshold:.12,rootMargin:'0px 0px -40px 0px'})
-  for(const sel of ['.head','.card','.steps li','.dl','.notice','.vs','.or','.tabs','.panels','.timeline li','.signup','.faq details','.feat','.pv','.node','.split','.privacy','.phones figure'])
+  for(const sel of ['.head','.card','.steps li','.dl','.notice','.vs','.or','.tabs','.panels','.timeline li','.signup','.faq details','.feat','.pv','.node','.split','.privacy','.phones figure','.news-card','.cancel-card','.news-hero'])
     all(sel).forEach((el,i)=>{if(el.classList.contains('reveal'))return;el.classList.add('reveal');el.style.setProperty('--d',Math.min(i,5)*.08+'s');seen.observe(el)})
   all('.steps').forEach(el=>seen.observe(el))
 }else all('.steps').forEach(el=>el.classList.add('in'))
@@ -94,9 +94,9 @@ const token=new URLSearchParams(location.search).get('unsubscribe')
 if(token){
   // cancelar pede um toque: leitores de e-mail abrem os links sozinhos para os verificar
   history.replaceState(null,'',location.pathname+'#atualizacoes')
-  form.hidden=true;one('#atualizacoes').scrollIntoView()
+  form.hidden=true;one('#atualizacoes')?.scrollIntoView()
   const box=document.createElement('div'),b=document.createElement('button');box.className='leave';b.className='btn';b.type='button';b.textContent='Cancelar a minha inscrição'
-  box.append(b,status);form.after(box);one('.signup-text h2').textContent='Deixar de receber os avisos';one('.signup-text p').textContent='Toque no botão para sair da lista de e-mails.'
+  box.append(b,status);form.after(box);const sh=one('.signup-text h2'),sp=one('.signup-text p');if(sh)sh.textContent='Deixar de receber os avisos';if(sp)sp.textContent='Toque no botão para sair da lista de e-mails.'
   b.addEventListener('click',async()=>{b.disabled=true;try{await rpc('unsubscribe',{p_token:token});b.hidden=true;show('Pronto. Você não receberá novos avisos.','ok')}catch(e){b.disabled=false;show(e.message,'err')}})
 }
 email.addEventListener('input',()=>email.removeAttribute('aria-invalid'))

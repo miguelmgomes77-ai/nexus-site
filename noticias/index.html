@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#060607">
+<title>Notícias e avisos de versão do N.E.X.U.S</title>
+<meta name="description" content="Cadastre o seu e-mail para receber avisos de versões novas do N.E.X.U.S e veja como cancelar a inscrição quando quiser, pelo link de cada mensagem ou por e-mail.">
+<link rel="canonical" href="https://nexus-ia-oficial.netlify.app/noticias/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="N.E.X.U.S">
+<meta property="og:title" content="Notícias e avisos de versão do N.E.X.U.S">
+<meta property="og:description" content="Um e-mail quando sair uma versão nova. Sem spam, sem venda da lista, e cancelar é fácil.">
+<meta property="og:url" content="https://nexus-ia-oficial.netlify.app/noticias/">
+<meta property="og:image" content="https://nexus-ia-oficial.netlify.app/img/partilha.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css?v=3.1.0">
+<link rel="stylesheet" href="/site-a11y.css?v=3.1.0">
+</head>
+<body class="doc news-page">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="N.E.X.U.S, início"><img src="/logo.svg" width="34" height="34" alt=""><span>N.E.X.U.S</span></a>
+    <nav class="simple" aria-label="Site"><a href="/experimentar/">Experimentar</a><a href="/noticias/" aria-current="page">Notícias</a><a href="/guia/">Guia</a><a class="nav-cta" href="/#downloads">Baixar</a></nav>
+  </div>
+</header>
+<main id="conteudo" class="wrap news-main">
+  <section class="news-hero">
+    <span class="eyebrow">Notícias do N.E.X.U.S</span>
+    <h1>Saiba quando sair <span class="gold">uma versão nova.</span></h1>
+    <p class="lead2">Um e-mail quando houver lançamento ou aviso importante do projeto. O envio é feito à mão, então pode demorar um pouco depois do lançamento. Nada de spam e nada de venda da lista.</p>
+    <p class="meta">Versão atual: 3.1.0 · 24 de dezembro de 2026</p>
+  </section>
+
+  <section id="atualizacoes" class="news-signup" aria-labelledby="cadastro-titulo">
+    <div class="signup">
+      <div class="signup-glow" aria-hidden="true"></div>
+      <div class="signup-text">
+        <span class="core sm" aria-hidden="true">✦</span>
+        <h2 id="cadastro-titulo">Receba as versões novas</h2>
+        <p>Cadastre o seu e-mail para entrar na lista de avisos do site oficial. Esta lista é separada da lista de cada servidor caseiro. Você pode cancelar quando quiser, sem precisar de conta nem de senha.</p>
+      </div>
+      <noscript><p>O cadastro pelo formulário precisa do JavaScript ligado neste navegador. Se preferir, peça a inscrição por e-mail para <a href="mailto:miguelmgomes77@gmail.com?subject=Quero%20receber%20os%20avisos%20do%20N.E.X.U.S&amp;body=Ol%C3%A1%2C%20quero%20receber%20os%20avisos%20de%20vers%C3%A3o%20do%20N.E.X.U.S%20neste%20e-mail.">miguelmgomes77@gmail.com</a>. O aplicativo também avisa das versões novas, sem e-mail.</p></noscript>
+      <form id="signup" method="post" novalidate hidden>
+        <label class="trap" aria-hidden="true">Deixe este campo vazio<input name="company" tabindex="-1" autocomplete="off"></label>
+        <label class="field-label" for="email">Seu e-mail</label>
+        <div class="fields">
+          <input id="email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" aria-describedby="status">
+          <button class="btn" type="submit">Cadastrar e-mail</button>
+        </div>
+        <label class="consent"><input name="consent" type="checkbox" required><span>Quero receber os avisos de versão por e-mail. Li a <a href="/privacidade/#email">página de privacidade</a> e os <a href="/termos/#newsletter">termos da newsletter</a>, e posso cancelar quando quiser.</span></label>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </section>
+
+  <section id="cancelar" class="cancel-card" aria-labelledby="cancelar-titulo">
+    <div class="cancel-copy">
+      <span class="eyebrow">Cancelar a inscrição</span>
+      <h2 id="cancelar-titulo">Quer sair da lista?</h2>
+      <p>Cancelar é gratuito e não precisa de conta, senha nem explicação. Há dois caminhos:</p>
+      <ol class="cancel-steps">
+        <li><b>Pelo link da mensagem (mais rápido).</b> Cada e-mail de aviso traz um link de cancelamento com um código próprio da sua inscrição. Ao abrir o link, esta página mostra o botão <b>“Cancelar a minha inscrição”</b>; toque nele para confirmar. Pedimos esse toque de propósito, para leitores de e-mail que abrem links sozinhos não cancelarem você sem querer.</li>
+        <li><b>Por e-mail.</b> Se perdeu as mensagens ou o link não funcionou, escreva do endereço cadastrado pedindo o cancelamento. Não envie senhas nem documentos.</li>
+      </ol>
+      <p>Depois do cancelamento, o endereço sai da lista de avisos do site e não recebe novas mensagens dessa lista. Se você também se cadastrou na lista de um servidor caseiro, cancele essa outra lista pelo link das mensagens dele.</p>
+    </div>
+    <div class="cancel-actions">
+      <a class="btn glass" href="mailto:miguelmgomes77@gmail.com?subject=Cancelar%20minha%20inscri%C3%A7%C3%A3o%20nos%20avisos%20do%20N.E.X.U.S&amp;body=Ol%C3%A1%2C%20quero%20cancelar%20a%20inscri%C3%A7%C3%A3o%20deste%20e-mail%20na%20lista%20de%20avisos%20do%20N.E.X.U.S.%20Obrigado.">Cancelar por e-mail</a>
+      <p class="cancel-note">O botão abre o seu programa de e-mail com a mensagem pronta para <a href="mailto:miguelmgomes77@gmail.com">miguelmgomes77@gmail.com</a>. Confira se está enviando do endereço que quer remover.</p>
+    </div>
+  </section>
+
+  <section class="news-grid" aria-label="Como a lista funciona">
+    <article class="news-card">
+      <h2>O que você recebe</h2>
+      <p>Avisos de versões novas e comunicados importantes do N.E.X.U.S, como correções relevantes ou mudanças nestes termos. Sem propaganda de terceiros.</p>
+    </article>
+    <article class="news-card">
+      <h2>O que guardamos</h2>
+      <p>Só o endereço de e-mail, a data do cadastro e o registro do seu consentimento, guardados no Supabase apenas para enviar os avisos. Não vendemos nem partilhamos a lista para marketing. Detalhes na <a href="/privacidade/#email">privacidade</a>.</p>
+    </article>
+    <article class="news-card">
+      <h2>Os seus direitos</h2>
+      <p>Pela LGPD, você pode pedir confirmação, acesso, correção e apagamento dos seus dados, além de revogar o consentimento a qualquer momento. Veja como em <a href="/privacidade/#direitos">privacidade e direitos</a>.</p>
+    </article>
+  </section>
+
+  <p class="news-back"><a href="/">← Voltar ao início</a> · <a href="/#novidades">Ver o que mudou em cada versão</a> · <a href="/termos/#newsletter">Termos da newsletter</a></p>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand small" href="/"><span class="core xs" aria-hidden="true">✦</span> N.E.X.U.S</a>
+    <nav aria-label="Rodapé"><a href="/">Início</a><a href="/experimentar/">Experimentar</a><a href="/noticias/">Notícias</a><a href="/#downloads">Downloads</a><a href="/guia/">Guia</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos</a><a href="/cookies/">Cookies</a></nav>
+    <span class="copy">© 2026 N.E.X.U.S</span>
+  </div>
+</footer>
+<button id="topo" type="button" aria-label="Voltar ao topo">↑</button>
+<script src="/pagina.js?v=3.1.0" defer></script>
+<script src="/site-a11y.js?v=3.1.0" defer></script>
+</body>
+</html>

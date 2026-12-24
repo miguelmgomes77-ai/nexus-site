@@ -11,6 +11,8 @@
   Cache-Control: no-cache
 /guia/
   Cache-Control: no-cache
+/noticias/
+  Cache-Control: no-cache
 /privacidade/
   Cache-Control: no-cache
 /termos/

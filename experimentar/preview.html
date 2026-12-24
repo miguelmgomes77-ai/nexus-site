@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src data: blob:">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src data: blob:; connect-src 'none'; frame-src 'none'; worker-src 'none'; form-action 'none'; base-uri 'none'; navigate-to 'none'">
 <title>Pré-visualização</title>
 </head>
 <body>
@@ -11,7 +11,21 @@
 addEventListener('message',function on(e){
   if(e.source!==parent||typeof e.data?.nexusPreview!=='string')return
   removeEventListener('message',on)
-  document.open();document.write('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data: blob:; font-src data:; media-src data: blob:">'+e.data.nexusPreview);document.close()
+  // N128: dentro do aplicativo esta moldura vive no mesmo WebView da ponte
+  // nativa, e o Android entrega a interface a qualquer moldura. Tirar os
+  // nomes conhecidos antes de escrever o código alheio, sem deixar repor.
+  const bridges=['androidBridge','Capacitor','cordova','nexusApp','webkit']
+  for(const name of bridges){
+    try{Object.defineProperty(window,name,{value:undefined,writable:false,configurable:false})}catch{try{delete window[name]}catch{}}
+  }
+  // fail-closed: se alguma ponte nativa resistiu (propriedade não-configurável
+  // injetada pelo WebView), o código alheio NÃO é escrito — antes o catch
+  // silencioso seguia para o document.write com a ponte ao alcance da página.
+  if(bridges.some(name=>window[name]!==undefined)){
+    document.body.textContent='Pré-visualização recusada: este aparelho não conseguiu isolar a página de teste das pontes do aplicativo, por isso o código não foi executado.'
+    return
+  }
+  document.open();document.write('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; img-src data: blob:; font-src data:; media-src data: blob:; connect-src \'none\'; frame-src \'none\'; worker-src \'none\'; form-action \'none\'; base-uri \'none\'; navigate-to \'none\'">'+e.data.nexusPreview);document.close()
 })
 </script>
 </body>

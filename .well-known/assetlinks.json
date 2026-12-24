@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.nexus.assistente",
+      "sha256_cert_fingerprints": [
+        "A6:61:9A:DA:D5:B1:E6:BA:F7:53:A7:89:2E:DC:FE:C4:48:02:AC:06:89:32:1D:E4:2C:F5:5C:F1:EA:76:B7:7D"
+      ]
+    }
+  }
+]

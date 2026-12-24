@@ -13,36 +13,41 @@
 <meta property="og:description" content="Instale uma inteligência artificial no seu computador com Windows, escolha o modelo no Ollama e ligue o celular Android e os outros PCs da casa.">
 <meta property="og:url" content="https://nexus-ia-oficial.netlify.app/guia/">
 <meta property="og:image" content="https://nexus-ia-oficial.netlify.app/img/partilha.png">
-<link rel="icon" href="../logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../site.css?v=3.0.1">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/site.css?v=3.1.0">
+<link rel="stylesheet" href="/site-a11y.css?v=3.1.0">
 </head>
 <body class="doc">
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="../" aria-label="N.E.X.U.S, início"><img src="../logo.svg" width="34" height="34" alt=""><span>N.E.X.U.S</span></a>
-    <nav class="simple" aria-label="Site"><a href="../experimentar/">Experimentar</a><a href="../guia/">Guia</a><a class="nav-cta" href="../#downloads">Baixar</a></nav>
+    <a class="brand" href="/" aria-label="N.E.X.U.S, início"><img src="/logo.svg" width="34" height="34" alt=""><span>N.E.X.U.S</span></a>
+    <nav class="simple" aria-label="Site"><a href="/experimentar/">Experimentar</a><a href="/guia/">Guia</a><a class="nav-cta" href="/#downloads">Baixar</a></nav>
   </div>
 </header>
 <main id="conteudo" class="wrap prose">
 <h1>Guia do N.E.X.U.S</h1>
 <p class="lead2">Da instalação ao primeiro lembrete no celular. Reserve uns 15 minutos, quase todos à espera do download do modelo de IA.</p>
-<p class="meta">Versão 3.0.1 · 23 de dezembro de 2026</p>
+<p class="meta">Versão 3.1.0 · 24 de dezembro de 2026</p>
 
 <h2>1. Instale o Servidor no PC principal</h2>
 <ol>
 <li>Baixe o <a href="https://nexus-ia-oficial.netlify.app/#downloads">N.E.X.U.S Servidor</a> e abra o instalador.</li>
 <li>Se aparecer “O Windows protegeu o computador”, toque em <b>Mais informações</b> e em <b>Executar assim mesmo</b>. O aviso existe porque o instalador ainda não tem uma assinatura paga.</li>
-<li>Ao abrir pela primeira vez, crie a <b>conta do dono</b>. A senha tem pelo menos 12 caracteres. Guarde-a bem: só esse computador consegue trocá-la.</li>
+<li>Ao abrir pela primeira vez, crie a <b>conta do dono</b> nesse computador (passo 1 de 3). O nome usa letras sem acento, números, <code>_</code> ou <code>-</code>; a senha tem pelo menos 12 caracteres. Guarde-a bem: só esse computador consegue trocá-la. Sem conta do dono, os outros aparelhos só veem “configuração pendente” — por isso este passo vem antes de tudo.</li>
 <li>Se o Windows perguntar sobre a rede, permita em <b>redes privadas</b>.</li>
 </ol>
 <p>O Servidor já é um N.E.X.U.S completo: nesse PC não é preciso instalar o Desktop.</p>
+<h3>Se a sua conta veio de uma versão antiga (ativação)</h3>
+<p>Contas antigas podem pedir <b>ativação</b> no primeiro login: entre com o nome, a senha provisória e o <b>código de ativação</b> da página <code>ativacao.html</code> que o Servidor abre nesse computador. Antes de concluir, leia o QR Code dessa página com o aplicativo autenticador do celular e guarde a <b>frase do ADM</b> que ela mostra: a tela pede o código do autenticador e a frase para confirmar, e ao concluir o arquivo <code>ativacao.html</code> é apagado — ele é a única cópia do QR e da frase. Se fechar sem concluir, o Servidor reabre a página na próxima abertura. Perdeu o arquivo? Recupere o acesso no próprio PC do servidor, em <b>Conta → Entrar → Esqueci a senha do dono</b>.</p>
+<h3>O que é o ADM</h3>
+<p>O <b>ADM</b> é a área de administração do Servidor (contas, inteligência artificial, cópias, acesso). Só o dono e os administradores entram, e ele pede a <b>senha de administração</b> de novo — a mesma da conta, a não ser que você crie uma frase separada em <b>ADM → Segurança</b>. A sessão do ADM termina depois de 10 minutos sem uso: se ele pedir a senha outra vez, é normal. Para entrar no ADM a partir de outro aparelho, ligue antes o <b>autenticador</b> no computador do servidor (<b>ADM → Segurança → Ligar o autenticador</b>, lendo o QR Code com o celular); sem ele, o ADM de fora não abre.</p>
 
 <h2>2. Escolha a inteligência artificial</h2>
 <h3>No seu computador, com o Ollama (recomendado)</h3>
 <ol>
 <li>Instale o <a href="https://ollama.com/download" rel="noopener">Ollama</a>. É grátis.</li>
-<li>No passo 2 do N.E.X.U.S, toque em <b>Baixar</b> no modelo que combina com a memória do PC:</li>
+<li>Volte ao N.E.X.U.S: no <b>passo 2 de 3</b> ele pede a senha do ADM (a que você acabou de criar) e mostra os modelos. Toque no <b>cartão do modelo</b> que combina com a memória do PC. Sem Ollama aberto e sem modelo baixado, o chat abre mas a IA não responde — não é erro de login.</li>
 </ol>
 <table><thead><tr><th>Memória do PC</th><th>Modelo</th><th>Download</th></tr></thead><tbody>
 <tr><td>4 GB</td><td>Llama 3.2 de 1B</td><td>1,3 GB</td></tr>
@@ -50,16 +55,16 @@
 <tr><td>16 GB</td><td>Qwen 2.5 de 7B</td><td>4,7 GB</td></tr>
 </tbody></table>
 <h3>Por um serviço na internet</h3>
-<p>Em <b>ADM → Inteligência artificial</b>, escolha a API ou o FreeLLMAPI e escreva o endereço, o modelo e a sua chave. As conversas passam a ir para esse serviço, e o N.E.X.U.S avisa cada pessoa antes.</p>
+<p>Entre no <b>ADM</b> com a senha de administração e, em <b>ADM → Inteligência artificial</b>, escolha a API ou o FreeLLMAPI e escreva o endereço, o modelo e a sua chave. As conversas passam a ir para esse serviço, e o N.E.X.U.S avisa cada pessoa antes.</p>
 
 <h2>3. Ligue o celular e os outros computadores</h2>
 <ol>
 <li>No PC do servidor, abra a tela <b>Servidor</b>. Ela mostra o endereço, um código de 8 números e o botão <b>Convidar</b>.</li>
-<li>Instale o N.E.X.U.S <b>Android</b> ou <b>Desktop</b> no outro aparelho, ligado ao mesmo Wi-Fi.</li>
+<li>Instale o N.E.X.U.S <a href="/#downloads"><b>Android</b> ou <b>Desktop</b></a> no outro aparelho, ligado ao mesmo Wi-Fi.</li>
 <li>Toque em <b>Procurar na minha rede</b>, escolha o servidor e digite o código. É preciso só uma vez.</li>
 </ol>
 <p>Outras maneiras: aponte a câmera para o QR Code do convite, abra o link do convite ou entre com uma conta criada pelo dono.</p>
-<p>No Android, abra o arquivo baixado e permita a instalação para o aplicativo que o abriu. Para falar com o N.E.X.U.S pelo botão do telefone, abra <b>Voz → Escolher o assistente</b>.</p>
+<p>No Android, abra o arquivo baixado e permita a instalação para o aplicativo que o abriu. Para falar com o N.E.X.U.S pelo botão do telefone, abra <b>Voz → Botão de assistente → Escolher o assistente</b>.</p>
 
 <h2>4. Use</h2>
 <ul>
@@ -91,17 +96,18 @@
 <h2>Se algo não funcionar</h2>
 <table><tbody>
 <tr><th>O celular não acha o servidor</th><td>O Servidor tem de estar aberto e os dois no mesmo Wi-Fi. Redes de convidados costumam separar os aparelhos. Escreva o endereço que aparece na tela Servidor.</td></tr>
-<tr><th>A IA não responde</th><td>Abra o Ollama e veja em ADM → Inteligência artificial se há um modelo baixado.</td></tr>
+<tr><th>A IA não responde</th><td>Abra o Ollama e veja em ADM → Inteligência artificial se há um modelo baixado. Se a tela diz “configuração pendente”, ainda falta criar a conta do dono no PC do servidor (passo 1).</td></tr>
+<tr><th>Pede código de ativação / autenticador</th><td>Conta antiga: use o código, o QR e a frase da página <code>ativacao.html</code> no PC do servidor (veja “Se a sua conta veio de uma versão antiga”). ADM de outro aparelho exige o autenticador ligado antes no PC do servidor.</td></tr>
 <tr><th>A resposta demora</th><td>Sem placa de vídeo, a primeira leva perto de um minuto. Um modelo menor responde mais depressa.</td></tr>
-<tr><th>Esqueci a senha do dono</th><td>No PC do servidor, abra <b>Entrar</b> e toque em <b>Esqueci a senha do dono</b>. Só funciona nesse computador.</td></tr>
+<tr><th>Esqueci a senha do dono</th><td>No PC do servidor, abra <b>Conta</b>, na aba <b>Entrar</b>, e toque em <b>Esqueci a senha do dono</b>. Só funciona nesse computador.</td></tr>
 <tr><th>O lembrete não tocou no Android</th><td>Abra a Agenda e permita as notificações. Alguns fabricantes fecham aplicativos: tire o N.E.X.U.S da economia de bateria.</td></tr>
-<tr><th>O Android pede para atualizar uma peça</th><td>Atualize o “Android System WebView” na Play Store e abra o N.E.X.U.S de novo.</td></tr>
+<tr><th>O Android pede para atualizar uma peça</th><td>No Android 10 ou mais novo, atualize o “Android System WebView” na Play Store. No Android 7 a 9, quem fornece o WebView é o Chrome: atualize o Chrome. Depois abra o N.E.X.U.S de novo.</td></tr>
 </tbody></table>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <a class="brand small" href="../"><span class="core xs" aria-hidden="true">✦</span> N.E.X.U.S</a>
-    <nav aria-label="Rodapé"><a href="../">Início</a><a href="../experimentar/">Experimentar</a><a href="../#downloads">Downloads</a><a href="../guia/">Guia</a><a href="../privacidade/">Privacidade</a><a href="../termos/">Termos de uso</a></nav>
+    <a class="brand small" href="/"><span class="core xs" aria-hidden="true">✦</span> N.E.X.U.S</a>
+    <nav aria-label="Rodapé"><a href="/">Início</a><a href="/experimentar/">Experimentar</a><a href="/#downloads">Downloads</a><a href="/guia/">Guia</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos</a><a href="/cookies/">Cookies</a></nav>
     <span class="copy">© 2026 N.E.X.U.S</span>
   </div>
 </footer>

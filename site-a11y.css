@@ -1,0 +1,26 @@
+/* Correções de acessibilidade do site público (lote 13). Carregado depois de site.css.
+   F10-03: o degradê dourado escurecia até 3,99:1 sob o texto #1b1406.
+   As duas pontas novas ficam acima de 6:1 (AA pede 4,5:1 no texto normal). */
+:root{--metal:linear-gradient(120deg,#d4a94e,#c08a2e 55%,#d4a94e)}
+.btn,.badge,.nav-cta,.tabs [aria-selected="true"]{color:#1b1406}
+.app-input{color:#a89c85}
+/* P67: conteúdo que aparece ao rolar não pode receber foco invisível */
+.reveal:focus-within,.reveal:focus{opacity:1!important;transform:none!important}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1!important;transform:none!important}
+}
+/* Impressão/PDF do guia: nada cortado nem invisível (ajuda N194, não substitui PDF com tags) */
+@media print{
+  .top,.foot,#topo,#progress,#dust,.menu-toggle{display:none!important}
+  .reveal,.hero-in>*{opacity:1!important;transform:none!important;animation:none!important}
+  body{background:#fff!important;color:#111!important}
+  a{color:#111!important;text-decoration:underline}
+}
+
+/* N198: voltar ao topo invisível não pode receber foco pelo teclado */
+#topo{visibility:hidden}
+#topo.on{visibility:visible}
+/* F10-23: alvos de toque do site com pelo menos 44px onde o dedo mais erra */
+.tabs button{min-height:44px}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:6px}

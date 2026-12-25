@@ -531,3 +531,17 @@ h1{max-width:900px;font-size:clamp(40px,6.6vw,80px);line-height:1.02;letter-spac
   .news-card:hover{transform:none}
   .news-card:before{opacity:0}
 }
+
+/* ===== Polimento 25/12/2026: brilho dourado e seleção ===== */
+::selection{background:#d4a64a;color:#1b1406}
+html{scrollbar-color:#8a6a2a #0b0a09}
+.card:hover,.vs:hover{box-shadow:0 24px 50px -28px #d4a64a55}
+.dl:hover{box-shadow:0 28px 60px -30px #d4a64a66}
+.news-card:after{content:"";position:absolute;top:0;left:-80%;width:45%;height:100%;background:linear-gradient(100deg,transparent,#f6dc9626 50%,transparent);transform:skewX(-20deg);transition:left .8s ease;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+  .news-card:hover:after{left:130%}
+  .btn:active{transform:translateY(1px) scale(.99)}
+}
+@media(prefers-reduced-motion:reduce){
+  .news-card:after{display:none}
+}

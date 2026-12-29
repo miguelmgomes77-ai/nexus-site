@@ -545,3 +545,5 @@ html{scrollbar-color:#8a6a2a #0b0a09}
 @media(prefers-reduced-motion:reduce){
   .news-card:after{display:none}
 }
+
+.proxima{margin:-10px 0 22px;color:var(--gold-hi);font-size:15px;font-weight:600}.proxima a{color:inherit}

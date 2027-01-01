@@ -57,9 +57,9 @@ if(canvas&&!calm){
 {
   const list=one('#requisitos .tabs'),tabs=all('#requisitos [role=tab]')
   if(list&&tabs.length){
-    const pick=t=>tabs.forEach(x=>{const on=x===t,p=document.getElementById(x.getAttribute('aria-controls'));x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;if(p){p.hidden=!on;p.setAttribute('role','tabpanel')}})
+    const pick=t=>tabs.forEach(x=>{const on=x===t,p=document.getElementById(x.getAttribute('aria-controls'));x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;if(p){p.hidden=!on;p.setAttribute('role','tabpanel');if(x.id)p.setAttribute('aria-labelledby',x.id)}})
     list.hidden=false;all('.panel-title').forEach(x=>{x.hidden=true});pick(tabs[0])
-    tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(t));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const n=tabs[(i+k+tabs.length)%tabs.length];pick(n);n.focus()})})
+    tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(t));t.addEventListener('keydown',e=>{let n;if(e.key==='Home')n=tabs[0];else if(e.key==='End')n=tabs[tabs.length-1];else{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;n=tabs[(i+k+tabs.length)%tabs.length]}e.preventDefault();pick(n);n.focus()})})
   }
 }
 
@@ -97,7 +97,8 @@ if(token){
   form.hidden=true;one('#atualizacoes')?.scrollIntoView()
   const box=document.createElement('div'),b=document.createElement('button');box.className='leave';b.className='btn';b.type='button';b.textContent='Cancelar a minha inscrição'
   box.append(b,status);form.after(box);const sh=one('.signup-text h2'),sp=one('.signup-text p');if(sh)sh.textContent='Deixar de receber os avisos';if(sp)sp.textContent='Toque no botão para sair da lista de e-mails.'
-  b.addEventListener('click',async()=>{b.disabled=true;try{await rpc('unsubscribe',{p_token:token});b.hidden=true;show('Pronto. Você não receberá novos avisos.','ok')}catch(e){b.disabled=false;show(e.message,'err')}})
+  b.addEventListener('click',async()=>{b.disabled=true;try{await rpc('unsubscribe',{p_token:token});b.hidden=true;show('Pronto. Você não receberá novos avisos.','ok');status.tabIndex=-1;status.focus()}catch(e){b.disabled=false;show(e.message,'err');b.focus()}})
+  b.focus({preventScroll:true})
 }
 email.addEventListener('input',()=>email.removeAttribute('aria-invalid'))
 const consent=form.querySelector('input[name=consent]')
@@ -116,4 +117,4 @@ form.addEventListener('submit',async e=>{
 }
 
 /* Ano do rodapé sempre atual */
-{const y=new Date().getFullYear();if(y>2026)all('.copy').forEach(el=>{el.textContent=el.textContent.replace('2026','2026–'+y)})}
+{const y=new Date().getFullYear();if(y>2026)all('.copy').forEach(el=>{el.textContent='© 2026–'+y+' N.E.X.U.S'})}

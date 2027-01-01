@@ -569,3 +569,16 @@ section[id],article[id],h2[id],h3[id]{scroll-margin-top:96px}
 @media(prefers-reduced-motion:reduce){
   .faq details:hover{transform:none}
 }
+
+/* ===== Polimento 01/01/2027 (2): sublinhado dourado nos links de navegacao ===== */
+.foot nav a,.simple a{position:relative}
+.foot nav a:after,.simple a:after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:linear-gradient(90deg,transparent,var(--gold-hi),transparent);transform:scaleX(0);transform-origin:center;opacity:0}
+.foot nav a:after{left:0;right:0;bottom:-3px}
+.foot nav a:hover:after,.foot nav a:focus-visible:after,.simple a:hover:after,.simple a:focus-visible:after,.simple a[aria-current="page"]:after{transform:scaleX(1);opacity:1}
+.simple a[aria-current="page"]{color:#fff}
+@media(prefers-reduced-motion:no-preference){
+  .foot nav a:after,.simple a:after{transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s}
+}
+@media(prefers-reduced-motion:reduce){
+  .foot nav a:after,.simple a:after{transition:none}
+}

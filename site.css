@@ -546,3 +546,13 @@ html{scrollbar-color:#8a6a2a #0b0a09}
 @media(prefers-reduced-motion:reduce){
   .news-card:after{display:none}
 }
+
+/* ===== Polimento 31/12/2026: foco visível, âncoras e links ===== */
+:focus-visible{outline:2px solid #f6dc96;outline-offset:3px;border-radius:6px}
+section[id],article[id],h2[id],h3[id]{scroll-margin-top:96px}
+.prose a,.news-back a,.cancel-note a{text-decoration-color:#d4a64a88;text-underline-offset:3px;transition:color .25s,text-decoration-color .25s}
+.prose a:hover,.news-back a:hover,.cancel-note a:hover{color:#f6dc96;text-decoration-color:#f6dc96}
+@media(prefers-reduced-motion:no-preference){
+  .foot nav a{transition:color .25s}
+  .dl,.card,.vs{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+}

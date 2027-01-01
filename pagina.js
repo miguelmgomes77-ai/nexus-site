@@ -114,3 +114,6 @@ form.addEventListener('submit',async e=>{
   finally{b.disabled=false;b.textContent='Cadastrar e-mail'}
 })
 }
+
+/* Ano do rodapé sempre atual */
+{const y=new Date().getFullYear();if(y>2026)all('.copy').forEach(el=>{el.textContent=el.textContent.replace('2026','2026–'+y)})}

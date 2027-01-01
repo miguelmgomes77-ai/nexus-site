@@ -556,3 +556,16 @@ section[id],article[id],h2[id],h3[id]{scroll-margin-top:96px}
   .foot nav a{transition:color .25s}
   .dl,.card,.vs{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
 }
+
+/* ===== Polimento 01/01/2027: pilula da proxima versao e FAQ ===== */
+.proxima{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line-gold);border-radius:99px;background:#d4a64a0d}
+.proxima:before{content:"✦";font-size:11px;color:var(--gold)}
+.faq details:hover{border-color:#d4a64a55}
+.faq summary:hover{color:#fff}
+@media(prefers-reduced-motion:no-preference){
+  .faq details{transition:border-color .3s,background .3s,transform .3s}
+  .faq details:hover{transform:translateY(-2px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .faq details:hover{transform:none}
+}

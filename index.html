@@ -21,7 +21,7 @@
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="manifest" href="site.webmanifest">
 <link rel="apple-touch-icon" href="img/192.png">
-<link rel="stylesheet" href="site.css?v=3.1.0-20270101b">
+<link rel="stylesheet" href="site.css?v=3.1.0-20270101c">
 <link rel="stylesheet" href="site-a11y.css?v=3.1.0">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"N.E.X.U.S","description":"Assistente com inteligência artificial em português que roda no computador da pessoa e atende celulares e outros PCs.","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows 10, Windows 11, Android 8.0 ou mais novo","softwareVersion":"3.1.0","datePublished":"2026-12-24","inLanguage":"pt-BR","url":"https://nexus-ia-oficial.netlify.app/","downloadUrl":"https://nexus-ia-oficial.netlify.app/#downloads","image":"https://nexus-ia-oficial.netlify.app/img/partilha.png","screenshot":"https://nexus-ia-oficial.netlify.app/img/conversa.webp","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
 </head>
@@ -376,11 +376,11 @@
         <label class="trap" aria-hidden="true">Deixe este campo vazio<input name="company" tabindex="-1" autocomplete="off"></label>
         <label class="field-label" for="email">Seu e-mail</label>
         <div class="fields">
-          <input id="email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" aria-describedby="status">
+          <input id="email" type="email" name="email" required maxlength="254" autocomplete="email" inputmode="email" placeholder="voce@exemplo.com" aria-describedby="status" autocapitalize="none" autocorrect="off" spellcheck="false">
           <button class="btn" type="submit">Cadastrar e-mail</button>
         </div>
         <label class="consent"><input name="consent" type="checkbox" required><span>Quero receber os avisos de versão por e-mail. Li a <a href="./privacidade/#email">página de privacidade</a> e posso cancelar quando quiser.</span></label>
-        <div class="status" id="status" role="status"></div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
       </form>
     </div>
   </section>
@@ -414,7 +414,7 @@
   </div>
 </footer>
 <button id="topo" type="button" aria-label="Voltar ao topo">↑</button>
-<script src="pagina.js?v=3.1.0-20270101b" defer></script>
+<script src="pagina.js?v=3.1.0-20270101c" defer></script>
 <script src="site-a11y.js?v=3.1.0" defer></script>
 </body>
 </html>

@@ -626,3 +626,28 @@ section:target,h2:target,h3:target{outline:1px solid #d4a64a88;outline-offset:8p
   section:target,h2:target,h3:target{outline:none;box-shadow:none;animation:none!important}
   .status:not(:empty){background:#fff}
 }
+
+/* ===== Polimento 02/01/2027 (5): contraste pedido pelo sistema ===== */
+/* Quem pediu mais contraste no sistema ganha texto secundario mais claro,
+   bordas mais firmes e link sublinhado, sem mudar a identidade dourada. */
+@media(prefers-contrast:more){
+  :root{--muted:#c9c0aa;--line:#ffffff2e;--line-gold:#d4a64a66}
+  .prose a,.news-back a,.cancel-note a,.foot nav a{text-decoration:underline;text-underline-offset:3px}
+  .btn.glass{border-color:#ffffff40}
+  .faq details,.card,.dl,.news-card,.cancel-card,.signup{border-color:#d4a64a4d}
+}
+/* Contraste forcado (ex.: alto contraste do Windows): o degradê dourado
+   recortado no texto sumiria, entao titulo, estrela e botao voltam a
+   cores do sistema com borda visivel. */
+@media(forced-colors:active){
+  .gold,.core{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:CanvasText;-webkit-text-fill-color:CanvasText;animation:none;filter:none}
+  .btn,.btn.glass,#menu .nav-cta,.nav-cta{background:ButtonFace;color:ButtonText;border:1px solid ButtonText;box-shadow:none}
+  .btn:after,.news-card:after{display:none}
+  .card,.dl,.vs,.news-card,.cancel-card,.signup,.faq details,.proxima,.status:not(:empty),code{border:1px solid CanvasText;box-shadow:none;background:Canvas;color:CanvasText}
+  a{color:LinkText}
+  :focus-visible,.status:focus{outline:2px solid Highlight;outline-offset:3px}
+  .ring,.hero:before,.hero:after,.news-hero:before,#dust{display:none}
+  .skip{background:Canvas;color:LinkText;border:1px solid LinkText}
+  section:target,h2:target,h3:target{outline:2px solid Highlight;animation:none}
+  #topo{border:1px solid ButtonText;background:ButtonFace;color:ButtonText}
+}

@@ -601,3 +601,28 @@ section[id],article[id],h2[id],h3[id]{scroll-margin-top:96px}
 @media print{
   .prose>h1,.prose>.lead2,.prose>.meta{animation:none!important}
 }
+
+/* ===== Polimento 02/01/2027 (4): titulos equilibrados, ancora destacada e aviso do cadastro ===== */
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+.status:not(:empty){padding:10px 12px;border:1px solid var(--line-gold);border-radius:12px;background:#d4a64a0d}
+.status.ok:before{content:"\2713  ";font-weight:700}
+.status.err{border-color:#e07a5a66;background:#e07a5a0d}
+.status.err:before{content:"!  ";font-weight:700}
+.consent input{width:18px;height:18px;flex:none}
+.consent:focus-within{color:#e2d9c4}
+.dl:focus-within,.card:focus-within{border-color:#d4a64a55;box-shadow:0 24px 50px -28px #d4a64a55}
+.dl:focus-within:before,.card:focus-within:before{opacity:1}
+section:target,h2:target,h3:target{outline:1px solid #d4a64a88;outline-offset:8px;border-radius:12px}
+@media(prefers-reduced-motion:no-preference){
+  .dl:focus-within,.card:focus-within{transform:translateY(-4px)}
+  section:target,h2:target,h3:target{animation:targetGlow 2.2s ease-out 1}
+  @keyframes targetGlow{0%{outline-color:#f6dc96;box-shadow:0 0 0 6px #d4a64a2b}100%{outline-color:#d4a64a88;box-shadow:0 0 0 0 transparent}}
+}
+@media(prefers-reduced-motion:reduce){
+  .dl:focus-within,.card:focus-within{transform:none}
+}
+@media print{
+  section:target,h2:target,h3:target{outline:none;box-shadow:none;animation:none!important}
+  .status:not(:empty){background:#fff}
+}

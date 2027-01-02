@@ -582,3 +582,22 @@ section[id],article[id],h2[id],h3[id]{scroll-margin-top:96px}
 @media(prefers-reduced-motion:reduce){
   .foot nav a:after,.simple a:after{transition:none}
 }
+
+/* ===== Polimento 01/01/2027 (3): entrada das paginas de texto, foco no cadastro ===== */
+.fields input{caret-color:var(--gold-hi)}
+.status:focus{outline:2px solid var(--gold-hi);outline-offset:4px;border-radius:8px}
+.foot nav a[aria-current="page"]{color:#fff}
+.foot nav a[aria-current="page"]:after{transform:scaleX(1);opacity:1}
+.signup:focus-within,.cancel-card:focus-within{border-color:#d4a64a88;box-shadow:0 30px 70px -34px #d4a64a66}
+@media(prefers-reduced-motion:no-preference){
+  .prose>h1{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+  .prose>.lead2{animation:rise .9s cubic-bezier(.2,.7,.2,1) .12s both}
+  .prose>.meta{animation:rise .9s cubic-bezier(.2,.7,.2,1) .24s both}
+  .signup,.cancel-card{transition:border-color .35s,box-shadow .35s}
+}
+@media(prefers-reduced-motion:reduce){
+  .prose>h1,.prose>.lead2,.prose>.meta{animation:none!important}
+}
+@media print{
+  .prose>h1,.prose>.lead2,.prose>.meta{animation:none!important}
+}

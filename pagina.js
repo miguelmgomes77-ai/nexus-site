@@ -110,7 +110,7 @@ form.addEventListener('submit',async e=>{
   if(d.get('consent')!=='on'){consent?.setAttribute('aria-invalid','true');consent?.focus();return show('Marque a caixa para aceitar receber os avisos.','err')}
   b.disabled=true;b.textContent='Enviando…';show('')
   // a resposta é a mesma para um e-mail novo ou repetido: ninguém descobre aqui quem está na lista
-  try{await rpc('subscribe',{p_email:value,p_consent:true,p_company:String(d.get('company')||'')});show('Pronto! Você receberá um aviso quando sair uma versão nova.','ok');form.reset()}
+  try{await rpc('subscribe',{p_email:value,p_consent:true,p_company:String(d.get('company')||'')});show('Pronto! Você receberá um aviso quando sair uma versão nova.','ok');form.reset();status.tabIndex=-1;status.focus()}
   catch(x){show(x.message,'err')}
   finally{b.disabled=false;b.textContent='Cadastrar e-mail'}
 })
